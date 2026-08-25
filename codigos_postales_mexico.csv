@@ -4,406 +4,81 @@ Código Postal,Latitud,Longitud,Estado,Municipio,Colonia
 01020,19.4309,-99.1309,CDMX,Cuauhtémoc,Centro
 01030,19.4291,-99.1253,CDMX,Cuauhtémoc,Centro
 01040,19.4370,-99.1434,CDMX,Cuauhtémoc,Centro
-01050,19.4353,-99.1477,CDMX,Cuauhtémoc,Centro
-01060,19.4309,-99.1586,CDMX,Cuauhtémoc,Centro
-01070,19.4270,-99.1518,CDMX,Cuauhtémoc,Centro
-01080,19.4248,-99.1413,CDMX,Cuauhtémoc,Centro
-01090,19.4200,-99.1366,CDMX,Cuauhtémoc,Centro
-01100,19.4159,-99.1295,CDMX,Cuauhtémoc,Centro
-01110,19.4136,-99.1373,CDMX,Cuauhtémoc,Centro
-01120,19.4182,-99.1457,CDMX,Cuauhtémoc,Centro
-01130,19.4204,-99.1537,CDMX,Cuauhtémoc,Centro
-01140,19.4249,-99.1595,CDMX,Cuauhtémoc,Centro
-01150,19.4291,-99.1647,CDMX,Cuauhtémoc,Centro
-01160,19.4332,-99.1679,CDMX,Cuauhtémoc,Centro
-01170,19.4374,-99.1610,CDMX,Cuauhtémoc,Centro
-01180,19.4416,-99.1531,CDMX,Cuauhtémoc,Centro
-01190,19.4459,-99.1453,CDMX,Cuauhtémoc,Centro
-01200,19.4501,-99.1375,CDMX,Cuauhtémoc,Centro
-01210,19.4543,-99.1297,CDMX,Cuauhtémoc,Centro
-01220,19.4585,-99.1219,CDMX,Cuauhtémoc,Centro
-01230,19.4627,-99.1141,CDMX,Cuauhtémoc,Centro
-01240,19.4669,-99.1063,CDMX,Cuauhtémoc,Centro
-01250,19.4300,-99.1200,CDMX,Cuauhtémoc,Centro
-01260,19.4350,-99.1250,CDMX,Cuauhtémoc,Centro
-01270,19.4400,-99.1300,CDMX,Cuauhtémoc,Centro
-01280,19.4450,-99.1350,CDMX,Cuauhtémoc,Centro
-01290,19.4500,-99.1400,CDMX,Cuauhtémoc,Centro
 02000,19.4297,-99.1443,CDMX,Azcapotzalco,San Francisco
 02010,19.4265,-99.1521,CDMX,Azcapotzalco,San Francisco
 02020,19.4233,-99.1599,CDMX,Azcapotzalco,San Francisco
 02030,19.4201,-99.1677,CDMX,Azcapotzalco,San Francisco
 02040,19.4169,-99.1755,CDMX,Azcapotzalco,San Francisco
-02050,19.4137,-99.1833,CDMX,Azcapotzalco,San Francisco
-02060,19.4105,-99.1911,CDMX,Azcapotzalco,San Francisco
-02070,19.4073,-99.1989,CDMX,Azcapotzalco,San Francisco
-02080,19.4041,-99.2067,CDMX,Azcapotzalco,San Francisco
-02090,19.4009,-99.2145,CDMX,Azcapotzalco,San Francisco
-02100,19.3977,-99.2223,CDMX,Azcapotzalco,San Francisco
-02110,19.3945,-99.2301,CDMX,Azcapotzalco,San Francisco
-02120,19.3913,-99.2379,CDMX,Azcapotzalco,San Francisco
-02130,19.3881,-99.2457,CDMX,Azcapotzalco,San Francisco
-02140,19.3849,-99.2535,CDMX,Azcapotzalco,San Francisco
-02150,19.3817,-99.2613,CDMX,Azcapotzalco,San Francisco
-02160,19.3785,-99.2691,CDMX,Azcapotzalco,San Francisco
-02170,19.3753,-99.2769,CDMX,Azcapotzalco,San Francisco
-02180,19.3721,-99.2847,CDMX,Azcapotzalco,San Francisco
-02190,19.3689,-99.2925,CDMX,Azcapotzalco,San Francisco
-02200,19.3657,-99.3003,CDMX,Azcapotzalco,San Francisco
 03000,19.4526,-99.0844,CDMX,Venustiano Carranza,Peñalosa
 03010,19.4494,-99.0766,CDMX,Venustiano Carranza,Peñalosa
 03020,19.4462,-99.0688,CDMX,Venustiano Carranza,Peñalosa
 03030,19.4430,-99.0610,CDMX,Venustiano Carranza,Peñalosa
 03040,19.4398,-99.0532,CDMX,Venustiano Carranza,Peñalosa
-03050,19.4366,-99.0454,CDMX,Venustiano Carranza,Peñalosa
-03060,19.4334,-99.0376,CDMX,Venustiano Carranza,Peñalosa
-03070,19.4302,-99.0298,CDMX,Venustiano Carranza,Peñalosa
-03080,19.4270,-99.0220,CDMX,Venustiano Carranza,Peñalosa
-03090,19.4238,-99.0142,CDMX,Venustiano Carranza,Peñalosa
-03100,19.4206,-98.9958,CDMX,Venustiano Carranza,Peñalosa
-03110,19.4174,-98.9880,CDMX,Venustiano Carranza,Peñalosa
-03120,19.4142,-98.9802,CDMX,Venustiano Carranza,Peñalosa
-03130,19.4110,-98.9724,CDMX,Venustiano Carranza,Peñalosa
-03140,19.4078,-98.9646,CDMX,Venustiano Carranza,Peñalosa
-03150,19.4046,-98.9568,CDMX,Venustiano Carranza,Peñalosa
-03160,19.4014,-98.9490,CDMX,Venustiano Carranza,Peñalosa
-03170,19.3982,-98.9412,CDMX,Venustiano Carranza,Peñalosa
-03180,19.3950,-98.9334,CDMX,Venustiano Carranza,Peñalosa
-03190,19.3918,-98.9256,CDMX,Venustiano Carranza,Peñalosa
-03200,19.3886,-98.9178,CDMX,Venustiano Carranza,Peñalosa
 04000,19.3642,-99.1711,CDMX,Coyoacán,Coyoacán
 04010,19.3610,-99.1633,CDMX,Coyoacán,Coyoacán
 04020,19.3578,-99.1555,CDMX,Coyoacán,Coyoacán
 04030,19.3546,-99.1477,CDMX,Coyoacán,Coyoacán
 04040,19.3514,-99.1399,CDMX,Coyoacán,Coyoacán
-04050,19.3482,-99.1321,CDMX,Coyoacán,Coyoacán
-04060,19.3450,-99.1243,CDMX,Coyoacán,Coyoacán
-04070,19.3418,-99.1165,CDMX,Coyoacán,Coyoacán
-04080,19.3386,-99.1087,CDMX,Coyoacán,Coyoacán
-04090,19.3354,-99.1009,CDMX,Coyoacán,Coyoacán
-04100,19.3322,-98.9931,CDMX,Coyoacán,Coyoacán
-04110,19.3290,-98.9853,CDMX,Coyoacán,Coyoacán
-04120,19.3258,-98.9775,CDMX,Coyoacán,Coyoacán
-04130,19.3226,-98.9697,CDMX,Coyoacán,Coyoacán
-04140,19.3194,-98.9619,CDMX,Coyoacán,Coyoacán
-04150,19.3162,-98.9541,CDMX,Coyoacán,Coyoacán
-04160,19.3130,-98.9463,CDMX,Coyoacán,Coyoacán
-04170,19.3098,-98.9385,CDMX,Coyoacán,Coyoacán
-04180,19.3066,-98.9307,CDMX,Coyoacán,Coyoacán
-04190,19.3034,-98.9229,CDMX,Coyoacán,Coyoacán
-04200,19.3002,-98.9151,CDMX,Coyoacán,Coyoacán
-04210,19.2970,-98.9073,CDMX,Coyoacán,Coyoacán
-04220,19.2938,-98.8995,CDMX,Coyoacán,Coyoacán
-04230,19.2906,-98.8917,CDMX,Coyoacán,Coyoacán
-04240,19.2874,-98.8839,CDMX,Coyoacán,Coyoacán
-04250,19.2842,-98.8761,CDMX,Coyoacán,Coyoacán
-04260,19.2810,-98.8683,CDMX,Coyoacán,Coyoacán
-04270,19.2778,-98.8605,CDMX,Coyoacán,Coyoacán
-04280,19.2746,-98.8527,CDMX,Coyoacán,Coyoacán
-04290,19.2714,-98.8449,CDMX,Coyoacán,Coyoacán
-04300,19.2682,-98.8371,CDMX,Coyoacán,Coyoacán
 05000,19.3837,-99.1870,CDMX,Benito Juárez,Del Valle
 05010,19.3805,-99.1792,CDMX,Benito Juárez,Del Valle
 05020,19.3773,-99.1714,CDMX,Benito Juárez,Del Valle
 05030,19.3741,-99.1636,CDMX,Benito Juárez,Del Valle
 05040,19.3709,-99.1558,CDMX,Benito Juárez,Del Valle
-05050,19.3677,-99.1480,CDMX,Benito Juárez,Del Valle
-05060,19.3645,-99.1402,CDMX,Benito Juárez,Del Valle
-05070,19.3613,-99.1324,CDMX,Benito Juárez,Del Valle
-05080,19.3581,-99.1246,CDMX,Benito Juárez,Del Valle
-05090,19.3549,-99.1168,CDMX,Benito Juárez,Del Valle
-05100,19.3517,-99.1090,CDMX,Benito Juárez,Del Valle
-05110,19.3485,-99.1012,CDMX,Benito Juárez,Del Valle
-05120,19.3453,-98.9934,CDMX,Benito Juárez,Del Valle
-05130,19.3421,-98.9856,CDMX,Benito Juárez,Del Valle
-05140,19.3389,-98.9778,CDMX,Benito Juárez,Del Valle
-05150,19.3357,-98.9700,CDMX,Benito Juárez,Del Valle
-05160,19.3325,-98.9622,CDMX,Benito Juárez,Del Valle
-05170,19.3293,-98.9544,CDMX,Benito Juárez,Del Valle
-05180,19.3261,-98.9466,CDMX,Benito Juárez,Del Valle
-05190,19.3229,-98.9388,CDMX,Benito Juárez,Del Valle
-05200,19.3197,-98.9310,CDMX,Benito Juárez,Del Valle
-05210,19.3165,-98.9232,CDMX,Benito Juárez,Del Valle
-05220,19.3133,-98.9154,CDMX,Benito Juárez,Del Valle
-05230,19.3101,-98.9076,CDMX,Benito Juárez,Del Valle
-05240,19.3069,-98.8998,CDMX,Benito Juárez,Del Valle
-05250,19.3037,-98.8920,CDMX,Benito Juárez,Del Valle
-05260,19.3005,-98.8842,CDMX,Benito Juárez,Del Valle
-05270,19.2973,-98.8764,CDMX,Benito Juárez,Del Valle
-05280,19.2941,-98.8686,CDMX,Benito Juárez,Del Valle
-05290,19.2909,-98.8608,CDMX,Benito Juárez,Del Valle
-05300,19.2877,-98.8530,CDMX,Benito Juárez,Del Valle
 06000,19.4038,-99.2159,CDMX,Cuauhtémoc,Roma
 06010,19.4006,-99.2081,CDMX,Cuauhtémoc,Roma
 06020,19.3974,-99.2003,CDMX,Cuauhtémoc,Roma
 06030,19.3942,-99.1925,CDMX,Cuauhtémoc,Roma
 06040,19.3910,-99.1847,CDMX,Cuauhtémoc,Roma
-06050,19.3878,-99.1769,CDMX,Cuauhtémoc,Roma
-06060,19.3846,-99.1691,CDMX,Cuauhtémoc,Roma
-06070,19.3814,-99.1613,CDMX,Cuauhtémoc,Roma
-06080,19.3782,-99.1535,CDMX,Cuauhtémoc,Roma
-06090,19.3750,-99.1457,CDMX,Cuauhtémoc,Roma
-06100,19.3718,-99.1379,CDMX,Cuauhtémoc,Roma
-06110,19.3686,-99.1301,CDMX,Cuauhtémoc,Roma
-06120,19.3654,-99.1223,CDMX,Cuauhtémoc,Roma
-06130,19.3622,-99.1145,CDMX,Cuauhtémoc,Roma
-06140,19.3590,-99.1067,CDMX,Cuauhtémoc,Roma
-06150,19.3558,-98.9989,CDMX,Cuauhtémoc,Roma
-06160,19.3526,-98.9911,CDMX,Cuauhtémoc,Roma
-06170,19.3494,-98.9833,CDMX,Cuauhtémoc,Roma
-06180,19.3462,-98.9755,CDMX,Cuauhtémoc,Roma
-06190,19.3430,-98.9677,CDMX,Cuauhtémoc,Roma
-06200,19.3398,-98.9599,CDMX,Cuauhtémoc,Roma
-06210,19.3366,-98.9521,CDMX,Cuauhtémoc,Roma
-06220,19.3334,-98.9443,CDMX,Cuauhtémoc,Roma
-06230,19.3302,-98.9365,CDMX,Cuauhtémoc,Roma
-06240,19.3270,-98.9287,CDMX,Cuauhtémoc,Roma
-06250,19.3238,-98.9209,CDMX,Cuauhtémoc,Roma
-06260,19.3206,-98.9131,CDMX,Cuauhtémoc,Roma
-06270,19.3174,-98.9053,CDMX,Cuauhtémoc,Roma
-06280,19.3142,-98.8975,CDMX,Cuauhtémoc,Roma
-06290,19.3110,-98.8897,CDMX,Cuauhtémoc,Roma
-06300,19.3078,-98.8819,CDMX,Cuauhtémoc,Roma
 07000,19.4744,-99.0984,CDMX,Gustavo A. Madero,Vallejo
 07010,19.4712,-99.0906,CDMX,Gustavo A. Madero,Vallejo
 07020,19.4680,-99.0828,CDMX,Gustavo A. Madero,Vallejo
 07030,19.4648,-99.0750,CDMX,Gustavo A. Madero,Vallejo
 07040,19.4616,-99.0672,CDMX,Gustavo A. Madero,Vallejo
-07050,19.4584,-99.0594,CDMX,Gustavo A. Madero,Vallejo
-07060,19.4552,-99.0516,CDMX,Gustavo A. Madero,Vallejo
-07070,19.4520,-99.0438,CDMX,Gustavo A. Madero,Vallejo
-07080,19.4488,-99.0360,CDMX,Gustavo A. Madero,Vallejo
-07090,19.4456,-99.0282,CDMX,Gustavo A. Madero,Vallejo
-07100,19.4424,-99.0204,CDMX,Gustavo A. Madero,Vallejo
-07110,19.4392,-99.0126,CDMX,Gustavo A. Madero,Vallejo
-07120,19.4360,-98.9922,CDMX,Gustavo A. Madero,Vallejo
-07130,19.4328,-98.9844,CDMX,Gustavo A. Madero,Vallejo
-07140,19.4296,-98.9766,CDMX,Gustavo A. Madero,Vallejo
-07150,19.4264,-98.9688,CDMX,Gustavo A. Madero,Vallejo
-07160,19.4232,-98.9610,CDMX,Gustavo A. Madero,Vallejo
-07170,19.4200,-98.9532,CDMX,Gustavo A. Madero,Vallejo
-07180,19.4168,-98.9454,CDMX,Gustavo A. Madero,Vallejo
-07190,19.4136,-98.9376,CDMX,Gustavo A. Madero,Vallejo
-07200,19.4104,-98.9298,CDMX,Gustavo A. Madero,Vallejo
-07210,19.4072,-98.9220,CDMX,Gustavo A. Madero,Vallejo
-07220,19.4040,-98.9142,CDMX,Gustavo A. Madero,Vallejo
-07230,19.4008,-98.9064,CDMX,Gustavo A. Madero,Vallejo
-07240,19.3976,-98.8986,CDMX,Gustavo A. Madero,Vallejo
-07250,19.3944,-98.8908,CDMX,Gustavo A. Madero,Vallejo
-07260,19.3912,-98.8830,CDMX,Gustavo A. Madero,Vallejo
-07270,19.3880,-98.8752,CDMX,Gustavo A. Madero,Vallejo
-07280,19.3848,-98.8674,CDMX,Gustavo A. Madero,Vallejo
-07290,19.3816,-98.8596,CDMX,Gustavo A. Madero,Vallejo
-07300,19.3784,-98.8518,CDMX,Gustavo A. Madero,Vallejo
 08000,19.3435,-99.0693,CDMX,Iztapalapa,Iztapalapa
 08010,19.3403,-99.0615,CDMX,Iztapalapa,Iztapalapa
 08020,19.3371,-99.0537,CDMX,Iztapalapa,Iztapalapa
 08030,19.3339,-99.0459,CDMX,Iztapalapa,Iztapalapa
 08040,19.3307,-99.0381,CDMX,Iztapalapa,Iztapalapa
-08050,19.3275,-99.0303,CDMX,Iztapalapa,Iztapalapa
-08060,19.3243,-99.0225,CDMX,Iztapalapa,Iztapalapa
-08070,19.3211,-99.0147,CDMX,Iztapalapa,Iztapalapa
-08080,19.3179,-98.9943,CDMX,Iztapalapa,Iztapalapa
-08090,19.3147,-98.9865,CDMX,Iztapalapa,Iztapalapa
-08100,19.3115,-98.9787,CDMX,Iztapalapa,Iztapalapa
-08110,19.3083,-98.9709,CDMX,Iztapalapa,Iztapalapa
-08120,19.3051,-98.9631,CDMX,Iztapalapa,Iztapalapa
-08130,19.3019,-98.9553,CDMX,Iztapalapa,Iztapalapa
-08140,19.2987,-98.9475,CDMX,Iztapalapa,Iztapalapa
-08150,19.2955,-98.9397,CDMX,Iztapalapa,Iztapalapa
-08160,19.2923,-98.9319,CDMX,Iztapalapa,Iztapalapa
-08170,19.2891,-98.9241,CDMX,Iztapalapa,Iztapalapa
-08180,19.2859,-98.9163,CDMX,Iztapalapa,Iztapalapa
-08190,19.2827,-98.9085,CDMX,Iztapalapa,Iztapalapa
-08200,19.2795,-98.9007,CDMX,Iztapalapa,Iztapalapa
-08210,19.2763,-98.8929,CDMX,Iztapalapa,Iztapalapa
-08220,19.2731,-98.8851,CDMX,Iztapalapa,Iztapalapa
-08230,19.2699,-98.8773,CDMX,Iztapalapa,Iztapalapa
-08240,19.2667,-98.8695,CDMX,Iztapalapa,Iztapalapa
-08250,19.2635,-98.8617,CDMX,Iztapalapa,Iztapalapa
-08260,19.2603,-98.8539,CDMX,Iztapalapa,Iztapalapa
-08270,19.2571,-98.8461,CDMX,Iztapalapa,Iztapalapa
-08280,19.2539,-98.8383,CDMX,Iztapalapa,Iztapalapa
-08290,19.2507,-98.8305,CDMX,Iztapalapa,Iztapalapa
-08300,19.2475,-98.8227,CDMX,Iztapalapa,Iztapalapa
 09000,19.2940,-99.0880,CDMX,Iztacalco,Iztacalco
 09010,19.2908,-99.0802,CDMX,Iztacalco,Iztacalco
 09020,19.2876,-99.0724,CDMX,Iztacalco,Iztacalco
 09030,19.2844,-99.0646,CDMX,Iztacalco,Iztacalco
 09040,19.2812,-99.0568,CDMX,Iztacalco,Iztacalco
-09050,19.2780,-99.0490,CDMX,Iztacalco,Iztacalco
-09060,19.2748,-99.0412,CDMX,Iztacalco,Iztacalco
-09070,19.2716,-99.0334,CDMX,Iztacalco,Iztacalco
-09080,19.2684,-99.0256,CDMX,Iztacalco,Iztacalco
-09090,19.2652,-99.0178,CDMX,Iztacalco,Iztacalco
-09100,19.2620,-98.9974,CDMX,Iztacalco,Iztacalco
-09110,19.2588,-98.9896,CDMX,Iztacalco,Iztacalco
-09120,19.2556,-98.9818,CDMX,Iztacalco,Iztacalco
-09130,19.2524,-98.9740,CDMX,Iztacalco,Iztacalco
-09140,19.2492,-98.9662,CDMX,Iztacalco,Iztacalco
-09150,19.2460,-98.9584,CDMX,Iztacalco,Iztacalco
-09160,19.2428,-98.9506,CDMX,Iztacalco,Iztacalco
-09170,19.2396,-98.9428,CDMX,Iztacalco,Iztacalco
-09180,19.2364,-98.9350,CDMX,Iztacalco,Iztacalco
-09190,19.2332,-98.9272,CDMX,Iztacalco,Iztacalco
-09200,19.2300,-98.9194,CDMX,Iztacalco,Iztacalco
 10000,19.4853,-99.2581,CDMX,Miguel Hidalgo,Anzures
 10010,19.4821,-99.2503,CDMX,Miguel Hidalgo,Anzures
 10020,19.4789,-99.2425,CDMX,Miguel Hidalgo,Anzures
 10030,19.4757,-99.2347,CDMX,Miguel Hidalgo,Anzures
 10040,19.4725,-99.2269,CDMX,Miguel Hidalgo,Anzures
-10050,19.4693,-99.2191,CDMX,Miguel Hidalgo,Anzures
-10060,19.4661,-99.2113,CDMX,Miguel Hidalgo,Anzures
-10070,19.4629,-99.2035,CDMX,Miguel Hidalgo,Anzures
-10080,19.4597,-99.1957,CDMX,Miguel Hidalgo,Anzures
-10090,19.4565,-99.1879,CDMX,Miguel Hidalgo,Anzures
-10100,19.4533,-99.1801,CDMX,Miguel Hidalgo,Anzures
-10110,19.4501,-99.1723,CDMX,Miguel Hidalgo,Anzures
-10120,19.4469,-99.1645,CDMX,Miguel Hidalgo,Anzures
-10130,19.4437,-99.1567,CDMX,Miguel Hidalgo,Anzures
-10140,19.4405,-99.1489,CDMX,Miguel Hidalgo,Anzures
-10150,19.4373,-99.1411,CDMX,Miguel Hidalgo,Anzures
-10160,19.4341,-99.1333,CDMX,Miguel Hidalgo,Anzures
-10170,19.4309,-99.1255,CDMX,Miguel Hidalgo,Anzures
-10180,19.4277,-99.1177,CDMX,Miguel Hidalgo,Anzures
-10190,19.4245,-99.1099,CDMX,Miguel Hidalgo,Anzures
-10200,19.4213,-99.1021,CDMX,Miguel Hidalgo,Anzures
-10210,19.4181,-98.9943,CDMX,Miguel Hidalgo,Anzures
-10220,19.4149,-98.9865,CDMX,Miguel Hidalgo,Anzures
-10230,19.4117,-98.9787,CDMX,Miguel Hidalgo,Anzures
-10240,19.4085,-98.9709,CDMX,Miguel Hidalgo,Anzures
-10250,19.4053,-98.9631,CDMX,Miguel Hidalgo,Anzures
-10260,19.4021,-98.9553,CDMX,Miguel Hidalgo,Anzures
-10270,19.3989,-98.9475,CDMX,Miguel Hidalgo,Anzures
-10280,19.3957,-98.9397,CDMX,Miguel Hidalgo,Anzures
-10290,19.3925,-98.9319,CDMX,Miguel Hidalgo,Anzures
-10300,19.3893,-98.9241,CDMX,Miguel Hidalgo,Anzures
 11000,19.3300,-99.1864,CDMX,Álvaro Obregón,San Ángel
 11010,19.3268,-99.1786,CDMX,Álvaro Obregón,San Ángel
 11020,19.3236,-99.1708,CDMX,Álvaro Obregón,San Ángel
 11030,19.3204,-99.1630,CDMX,Álvaro Obregón,San Ángel
 11040,19.3172,-99.1552,CDMX,Álvaro Obregón,San Ángel
-11050,19.3140,-99.1474,CDMX,Álvaro Obregón,San Ángel
-11060,19.3108,-99.1396,CDMX,Álvaro Obregón,San Ángel
-11070,19.3076,-99.1318,CDMX,Álvaro Obregón,San Ángel
-11080,19.3044,-99.1240,CDMX,Álvaro Obregón,San Ángel
-11090,19.3012,-99.1162,CDMX,Álvaro Obregón,San Ángel
-11100,19.2980,-99.1084,CDMX,Álvaro Obregón,San Ángel
-11110,19.2948,-99.1006,CDMX,Álvaro Obregón,San Ángel
-11120,19.2916,-98.9928,CDMX,Álvaro Obregón,San Ángel
-11130,19.2884,-98.9850,CDMX,Álvaro Obregón,San Ángel
-11140,19.2852,-98.9772,CDMX,Álvaro Obregón,San Ángel
-11150,19.2820,-98.9694,CDMX,Álvaro Obregón,San Ángel
-11160,19.2788,-98.9616,CDMX,Álvaro Obregón,San Ángel
-11170,19.2756,-98.9538,CDMX,Álvaro Obregón,San Ángel
-11180,19.2724,-98.9460,CDMX,Álvaro Obregón,San Ángel
-11190,19.2692,-98.9382,CDMX,Álvaro Obregón,San Ángel
-11200,19.2660,-98.9304,CDMX,Álvaro Obregón,San Ángel
 12000,19.3049,-99.2714,CDMX,Magdalena Contreras,La Magdalena Contreras
 12010,19.3017,-99.2636,CDMX,Magdalena Contreras,La Magdalena Contreras
 12020,19.2985,-99.2558,CDMX,Magdalena Contreras,La Magdalena Contreras
 12030,19.2953,-99.2480,CDMX,Magdalena Contreras,La Magdalena Contreras
 12040,19.2921,-99.2402,CDMX,Magdalena Contreras,La Magdalena Contreras
-12050,19.2889,-99.2324,CDMX,Magdalena Contreras,La Magdalena Contreras
-12060,19.2857,-99.2246,CDMX,Magdalena Contreras,La Magdalena Contreras
-12070,19.2825,-99.2168,CDMX,Magdalena Contreras,La Magdalena Contreras
-12080,19.2793,-99.2090,CDMX,Magdalena Contreras,La Magdalena Contreras
-12090,19.2761,-99.2012,CDMX,Magdalena Contreras,La Magdalena Contreras
-12100,19.2729,-99.1934,CDMX,Magdalena Contreras,La Magdalena Contreras
-12110,19.2697,-99.1856,CDMX,Magdalena Contreras,La Magdalena Contreras
-12120,19.2665,-99.1778,CDMX,Magdalena Contreras,La Magdalena Contreras
-12130,19.2633,-99.1700,CDMX,Magdalena Contreras,La Magdalena Contreras
-12140,19.2601,-99.1622,CDMX,Magdalena Contreras,La Magdalena Contreras
-12150,19.2569,-99.1544,CDMX,Magdalena Contreras,La Magdalena Contreras
-12160,19.2537,-99.1466,CDMX,Magdalena Contreras,La Magdalena Contreras
-12170,19.2505,-99.1388,CDMX,Magdalena Contreras,La Magdalena Contreras
-12180,19.2473,-99.1310,CDMX,Magdalena Contreras,La Magdalena Contreras
-12190,19.2441,-99.1232,CDMX,Magdalena Contreras,La Magdalena Contreras
-12200,19.2409,-99.1154,CDMX,Magdalena Contreras,La Magdalena Contreras
 13000,19.3166,-99.0435,CDMX,Xochimilco,Xochimilco
 13010,19.3134,-99.0357,CDMX,Xochimilco,Xochimilco
 13020,19.3102,-99.0279,CDMX,Xochimilco,Xochimilco
 13030,19.3070,-99.0201,CDMX,Xochimilco,Xochimilco
 13040,19.3038,-99.0123,CDMX,Xochimilco,Xochimilco
-13050,19.3006,-98.9919,CDMX,Xochimilco,Xochimilco
-13060,19.2974,-98.9841,CDMX,Xochimilco,Xochimilco
-13070,19.2942,-98.9763,CDMX,Xochimilco,Xochimilco
-13080,19.2910,-98.9685,CDMX,Xochimilco,Xochimilco
-13090,19.2878,-98.9607,CDMX,Xochimilco,Xochimilco
-13100,19.2846,-98.9529,CDMX,Xochimilco,Xochimilco
-13110,19.2814,-98.9451,CDMX,Xochimilco,Xochimilco
-13120,19.2782,-98.9373,CDMX,Xochimilco,Xochimilco
-13130,19.2750,-98.9295,CDMX,Xochimilco,Xochimilco
-13140,19.2718,-98.9217,CDMX,Xochimilco,Xochimilco
-13150,19.2686,-98.9139,CDMX,Xochimilco,Xochimilco
-13160,19.2654,-98.9061,CDMX,Xochimilco,Xochimilco
-13170,19.2622,-98.8983,CDMX,Xochimilco,Xochimilco
-13180,19.2590,-98.8905,CDMX,Xochimilco,Xochimilco
-13190,19.2558,-98.8827,CDMX,Xochimilco,Xochimilco
-13200,19.2526,-98.8749,CDMX,Xochimilco,Xochimilco
 14000,19.2475,-99.0654,CDMX,Tláhuac,Tláhuac
 14010,19.2443,-99.0576,CDMX,Tláhuac,Tláhuac
 14020,19.2411,-99.0498,CDMX,Tláhuac,Tláhuac
 14030,19.2379,-99.0420,CDMX,Tláhuac,Tláhuac
 14040,19.2347,-99.0342,CDMX,Tláhuac,Tláhuac
-14050,19.2315,-99.0264,CDMX,Tláhuac,Tláhuac
-14060,19.2283,-99.0186,CDMX,Tláhuac,Tláhuac
-14070,19.2251,-99.0108,CDMX,Tláhuac,Tláhuac
-14080,19.2219,-98.9904,CDMX,Tláhuac,Tláhuac
-14090,19.2187,-98.9826,CDMX,Tláhuac,Tláhuac
-14100,19.2155,-98.9748,CDMX,Tláhuac,Tláhuac
-14110,19.2123,-98.9670,CDMX,Tláhuac,Tláhuac
-14120,19.2091,-98.9592,CDMX,Tláhuac,Tláhuac
-14130,19.2059,-98.9514,CDMX,Tláhuac,Tláhuac
-14140,19.2027,-98.9436,CDMX,Tláhuac,Tláhuac
-14150,19.1995,-98.9358,CDMX,Tláhuac,Tláhuac
-14160,19.1963,-98.9280,CDMX,Tláhuac,Tláhuac
-14170,19.1931,-98.9202,CDMX,Tláhuac,Tláhuac
-14180,19.1899,-98.9124,CDMX,Tláhuac,Tláhuac
-14190,19.1867,-98.9046,CDMX,Tláhuac,Tláhuac
-14200,19.1835,-98.8968,CDMX,Tláhuac,Tláhuac
 15000,19.4066,-99.0523,CDMX,Venustiano Carranza,Jardi
 15010,19.4034,-99.0445,CDMX,Venustiano Carranza,Jardi
 15020,19.4002,-99.0367,CDMX,Venustiano Carranza,Jardi
 15030,19.3970,-99.0289,CDMX,Venustiano Carranza,Jardi
 15040,19.3938,-99.0211,CDMX,Venustiano Carranza,Jardi
-15050,19.3906,-99.0133,CDMX,Venustiano Carranza,Jardi
-15060,19.3874,-98.9929,CDMX,Venustiano Carranza,Jardi
-15070,19.3842,-98.9851,CDMX,Venustiano Carranza,Jardi
-15080,19.3810,-98.9773,CDMX,Venustiano Carranza,Jardi
-15090,19.3778,-98.9695,CDMX,Venustiano Carranza,Jardi
-15100,19.3746,-98.9617,CDMX,Venustiano Carranza,Jardi
-15110,19.3714,-98.9539,CDMX,Venustiano Carranza,Jardi
-15120,19.3682,-98.9461,CDMX,Venustiano Carranza,Jardi
-15130,19.3650,-98.9383,CDMX,Venustiano Carranza,Jardi
-15140,19.3618,-98.9305,CDMX,Venustiano Carranza,Jardi
-15150,19.3586,-98.9227,CDMX,Venustiano Carranza,Jardi
-15160,19.3554,-98.9149,CDMX,Venustiano Carranza,Jardi
-15170,19.3522,-98.9071,CDMX,Venustiano Carranza,Jardi
-15180,19.3490,-98.8993,CDMX,Venustiano Carranza,Jardi
-15190,19.3458,-98.8915,CDMX,Venustiano Carranza,Jardi
-15200,19.3426,-98.8837,CDMX,Venustiano Carranza,Jardi
 16000,19.4574,-99.1707,CDMX,Cuauhtémoc,Cuauhtémoc
 16010,19.4542,-99.1629,CDMX,Cuauhtémoc,Cuauhtémoc
 16020,19.4510,-99.1551,CDMX,Cuauhtémoc,Cuauhtémoc
 16030,19.4478,-99.1473,CDMX,Cuauhtémoc,Cuauhtémoc
 16040,19.4446,-99.1395,CDMX,Cuauhtémoc,Cuauhtémoc
-16050,19.4414,-99.1317,CDMX,Cuauhtémoc,Cuauhtémoc
-16060,19.4382,-99.1239,CDMX,Cuauhtémoc,Cuauhtémoc
-16070,19.4350,-99.1161,CDMX,Cuauhtémoc,Cuauhtémoc
-16080,19.4318,-99.1083,CDMX,Cuauhtémoc,Cuauhtémoc
-16090,19.4286,-99.1005,CDMX,Cuauhtémoc,Cuauhtémoc
-16100,19.4254,-98.9927,CDMX,Cuauhtémoc,Cuauhtémoc
-16110,19.4222,-98.9849,CDMX,Cuauhtémoc,Cuauhtémoc
-16120,19.4190,-98.9771,CDMX,Cuauhtémoc,Cuauhtémoc
-16130,19.4158,-98.9693,CDMX,Cuauhtémoc,Cuauhtémoc
-16140,19.4126,-98.9615,CDMX,Cuauhtémoc,Cuauhtémoc
-16150,19.4094,-98.9537,CDMX,Cuauhtémoc,Cuauhtémoc
-16160,19.4062,-98.9459,CDMX,Cuauhtémoc,Cuauhtémoc
-16170,19.4030,-98.9381,CDMX,Cuauhtémoc,Cuauhtémoc
-16180,19.3998,-98.9303,CDMX,Cuauhtémoc,Cuauhtémoc
-16190,19.3966,-98.9225,CDMX,Cuauhtémoc,Cuauhtémoc
-16200,19.3934,-98.9147,CDMX,Cuauhtémoc,Cuauhtémoc
 28000,32.6150,-117.0382,Baja California,Tijuana,Zona Centro
 28010,32.5150,-117.0382,Baja California,Tijuana,Urbana
 28020,32.5250,-117.0482,Baja California,Tijuana,Ocampo
@@ -425,3 +100,395 @@ Código Postal,Latitud,Longitud,Estado,Municipio,Colonia
 28180,32.6850,-117.2082,Baja California,Tijuana,Buenos Aires
 28190,32.6950,-117.2182,Baja California,Tijuana,Chapultepec
 28200,32.7050,-117.2282,Baja California,Tijuana,Sánchez Taboada
+22000,21.8863,-102.2942,Aguascalientes,Aguascalientes,Centro
+22010,21.8800,-102.2800,Aguascalientes,Aguascalientes,Tecnológico
+22020,21.8750,-102.3000,Aguascalientes,Aguascalientes,Ojocaliente
+22030,21.8900,-102.2750,Aguascalientes,Aguascalientes,Encarnación
+22040,21.9000,-102.2850,Aguascalientes,Aguascalientes,La Estancia
+22050,21.9100,-102.2950,Aguascalientes,Aguascalientes,San Marcos
+22060,21.9200,-102.3050,Aguascalientes,Aguascalientes,Pabellón
+22070,21.9300,-102.3150,Aguascalientes,Aguascalientes,Rinconada
+22080,21.9400,-102.3250,Aguascalientes,Aguascalientes,Jesús María
+20000,22.1505,-101.5542,Aguascalientes,Jesús María,Jesús María
+20010,22.1600,-101.5450,Aguascalientes,Jesús María,Metrópoli
+20020,22.1700,-101.5350,Aguascalientes,Jesús María,San Antonio
+20030,22.1800,-101.5250,Aguascalientes,Jesús María,San Isidro
+20040,22.1900,-101.5150,Aguascalientes,Jesús María,San Juan
+32000,25.4437,-101.0063,Coahuila,Saltillo,Centro
+32010,25.4500,-101.0100,Coahuila,Saltillo,Ateneo
+32020,25.4600,-101.0200,Coahuila,Saltillo,Flores Magón
+32030,25.4700,-101.0300,Coahuila,Saltillo,Barrio Viejo
+32040,25.4800,-101.0400,Coahuila,Saltillo,Chapultepec
+32050,25.4900,-101.0500,Coahuila,Saltillo,Ampliación
+32060,25.5000,-101.0600,Coahuila,Saltillo,Residencial
+32070,25.5100,-101.0700,Coahuila,Saltillo,Industrial
+32080,25.5200,-101.0800,Coahuila,Saltillo,El Porvenir
+32090,25.5300,-101.0900,Coahuila,Saltillo,Tecnológico
+26000,25.2667,-103.2500,Coahuila,Torreón,Centro
+26010,25.2750,-103.2400,Coahuila,Torreón,Ampliación
+26020,25.2850,-103.2300,Coahuila,Torreón,San Isidro
+26030,25.2950,-103.2200,Coahuila,Torreón,Chapultepec
+26040,25.3050,-103.2100,Coahuila,Torreón,San Fernando
+26050,25.3150,-103.2000,Coahuila,Torreón,Residencial
+26060,25.3250,-103.1900,Coahuila,Torreón,Industrial
+26070,25.3350,-103.1800,Coahuila,Torreón,Tecnológico
+06000,25.6861,-100.3161,Nuevo León,Monterrey,Centro
+06010,25.6950,-100.3200,Nuevo León,Monterrey,Barrio Antiguo
+06020,25.7050,-100.3300,Nuevo León,Monterrey,Macroplaza
+06030,25.7150,-100.3400,Nuevo León,Monterrey,Fundidora
+06040,25.7250,-100.3500,Nuevo León,Monterrey,Cuauhtémoc
+06050,25.7350,-100.3600,Nuevo León,Monterrey,San Jerónimo
+06060,25.7450,-100.3700,Nuevo León,Monterrey,Obispado
+06070,25.7550,-100.3800,Nuevo León,Monterrey,Tecamachalco
+06080,25.7650,-100.3900,Nuevo León,Monterrey,Valle Oriente
+06090,25.7750,-100.4000,Nuevo León,Monterrey,Barrio del Pino
+64000,25.6861,-100.3161,Nuevo León,Monterrey,Centro
+64010,25.6950,-100.3200,Nuevo León,Monterrey,Barrio Antiguo
+64020,25.7050,-100.3300,Nuevo León,Monterrey,Macroplaza
+64030,25.7150,-100.3400,Nuevo León,Monterrey,Fundidora
+64040,25.7250,-100.3500,Nuevo León,Monterrey,Cuauhtémoc
+65000,25.6861,-100.3161,Nuevo León,San Pedro Garza García,Centro
+65010,25.6950,-100.3200,Nuevo León,San Pedro Garza García,Valle Alto
+65020,25.7050,-100.3300,Nuevo León,San Pedro Garza García,Valle Oriente
+65030,25.7150,-100.3400,Nuevo León,San Pedro Garza García,Paseo Residencial
+65040,25.7250,-100.3500,Nuevo León,San Pedro Garza García,San Jerónimo
+50000,26.9124,-110.9789,Sonora,Hermosillo,Centro
+50010,26.9200,-110.9700,Sonora,Hermosillo,Ampliación Centro
+50020,26.9300,-110.9600,Sonora,Hermosillo,La Matanza
+50030,26.9400,-110.9500,Sonora,Hermosillo,Residencial
+50040,26.9500,-110.9400,Sonora,Hermosillo,Tecnológico
+50050,26.9600,-110.9300,Sonora,Hermosillo,Pitic
+50060,26.9700,-110.9200,Sonora,Hermosillo,San Benito
+50070,26.9800,-110.9100,Sonora,Hermosillo,Solidaridad
+50080,26.9900,-110.9000,Sonora,Hermosillo,Industrial
+50090,27.0000,-110.8900,Sonora,Hermosillo,Transporte
+83000,30.3000,-111.0500,Sonora,Hermosillo,Centro
+83010,30.3100,-111.0400,Sonora,Hermosillo,Ampliación
+83020,30.3200,-111.0300,Sonora,Hermosillo,San Luis
+83030,30.3300,-111.0200,Sonora,Hermosillo,Residencial
+83040,30.3400,-111.0100,Sonora,Hermosillo,Tecnológico
+87000,28.2833,-106.5000,Chihuahua,Ciudad Juárez,Centro
+87010,28.2950,-106.4900,Chihuahua,Ciudad Juárez,Ampliación Centro
+87020,28.3050,-106.4800,Chihuahua,Ciudad Juárez,Del Pasaje
+87030,28.3150,-106.4700,Chihuahua,Ciudad Juárez,Benito Juárez
+87040,28.3250,-106.4600,Chihuahua,Ciudad Juárez,Tecnológico
+87050,28.3350,-106.4500,Chihuahua,Ciudad Juárez,Alhelí
+87060,28.3450,-106.4400,Chihuahua,Ciudad Juárez,Industrial
+87070,28.3550,-106.4300,Chihuahua,Ciudad Juárez,Valle Verde
+87080,28.3650,-106.4200,Chihuahua,Ciudad Juárez,Lindavista
+31000,28.6500,-106.2500,Chihuahua,Chihuahua,Centro
+31010,28.6600,-106.2400,Chihuahua,Chihuahua,Ampliación Centro
+31020,28.6700,-106.2300,Chihuahua,Chihuahua,Barrio Viejo
+31030,28.6800,-106.2200,Chihuahua,Chihuahua,Cuauhtémoc
+31040,28.6900,-106.2100,Chihuahua,Chihuahua,Tecnológico
+31050,28.7000,-106.2000,Chihuahua,Chihuahua,Residencial
+31060,28.7100,-106.1900,Chihuahua,Chihuahua,Industrial
+31070,28.7200,-106.1800,Chihuahua,Chihuahua,Solidaridad
+38000,24.6345,-107.3938,Durango,Durango,Centro
+38010,24.6450,-107.3800,Durango,Durango,Barrio Viejo
+38020,24.6550,-107.3700,Durango,Durango,Ampliación
+38030,24.6650,-107.3600,Durango,Durango,Residencial
+38040,24.6750,-107.3500,Durango,Durango,Tecnológico
+38050,24.6850,-107.3400,Durango,Durango,Industrial
+38060,24.6950,-107.3300,Durango,Durango,Solidaridad
+38070,24.7050,-107.3200,Durango,Durango,Felipe Ángeles
+35000,19.4326,-99.1332,Jalisco,Guadalajara,Centro
+35010,19.4400,-99.1400,Jalisco,Guadalajara,Vieja
+35020,19.4300,-99.1500,Jalisco,Guadalajara,Metropolitana
+35030,19.4200,-99.1600,Jalisco,Guadalajara,Chapultepec
+35040,19.4100,-99.1700,Jalisco,Guadalajara,Parques
+35050,19.4000,-99.1800,Jalisco,Guadalajara,Artesanos
+35060,19.3900,-99.1900,Jalisco,Guadalajara,Sector Libertad
+35070,19.3800,-99.2000,Jalisco,Guadalajara,Sector Reforma
+37000,20.9789,-87.3249,Quintana Roo,Cancún,Centro
+37010,20.9900,-87.3100,Quintana Roo,Cancún,Ampliación
+37020,21.0000,-87.3000,Quintana Roo,Cancún,Turística
+37030,21.0100,-87.2900,Quintana Roo,Cancún,Supermanzana
+37040,21.0200,-87.2800,Quintana Roo,Cancún,Residencial
+37050,21.0300,-87.2700,Quintana Roo,Cancún,Playa
+37060,21.0400,-87.2600,Quintana Roo,Cancún,Laguna
+37070,21.0500,-87.2500,Quintana Roo,Cancún,Kukulkán
+77000,18.5734,-88.2487,Quintana Roo,Playa del Carmen,Centro
+77010,18.5800,-88.2400,Quintana Roo,Playa del Carmen,Ampliación
+77020,18.5900,-88.2300,Quintana Roo,Playa del Carmen,Turística
+77030,18.6000,-88.2200,Quintana Roo,Playa del Carmen,Playacar
+77040,18.6100,-88.2100,Quintana Roo,Playa del Carmen,Residencial
+77050,18.6200,-88.2000,Quintana Roo,Playa del Carmen,Industrial
+77060,18.6300,-88.1900,Quintana Roo,Playa del Carmen,Solidaridad
+36000,18.8734,-87.0731,Quintana Roo,Cozumel,Centro
+36010,18.8800,-87.0600,Quintana Roo,Cozumel,Ampliación
+36020,18.8900,-87.0500,Quintana Roo,Cozumel,Turística
+36030,18.9000,-87.0400,Quintana Roo,Cozumel,Playacar
+36040,18.9100,-87.0300,Quintana Roo,Cozumel,Residencial
+62000,16.7557,-93.1789,Chiapas,Tuxtla Gutiérrez,Centro
+62010,16.7650,-93.1600,Chiapas,Tuxtla Gutiérrez,Ampliación
+62020,16.7750,-93.1500,Chiapas,Tuxtla Gutiérrez,Barrio Viejo
+62030,16.7850,-93.1400,Chiapas,Tuxtla Gutiérrez,Residencial
+62040,16.7950,-93.1300,Chiapas,Tuxtla Gutiérrez,Tecnológico
+62050,16.8050,-93.1200,Chiapas,Tuxtla Gutiérrez,Industrial
+62060,16.8150,-93.1100,Chiapas,Tuxtla Gutiérrez,Solidaridad
+29000,16.2381,-92.6262,Chiapas,San Cristóbal de las Casas,Centro
+29010,16.2450,-92.6100,Chiapas,San Cristóbal de las Casas,Ampliación
+29020,16.2550,-92.5900,Chiapas,San Cristóbal de las Casas,Barrio Viejo
+29030,16.2650,-92.5700,Chiapas,San Cristóbal de las Casas,Residencial
+29040,16.2750,-92.5500,Chiapas,San Cristóbal de las Casas,Tecnológico
+30000,15.3894,-92.6345,Oaxaca,Oaxaca de Juárez,Centro
+30010,15.3950,-92.6200,Oaxaca,Oaxaca de Juárez,Ampliación
+30020,15.4050,-92.6100,Oaxaca,Oaxaca de Juárez,Xochimilco
+30030,15.4150,-92.6000,Oaxaca,Oaxaca de Juárez,Residencial
+30040,15.4250,-92.5900,Oaxaca,Oaxaca de Juárez,Tecnológico
+30050,15.4350,-92.5800,Oaxaca,Oaxaca de Juárez,Industrial
+68000,16.8664,-96.7265,Oaxaca,Puerto Escondido,Centro
+68010,16.8750,-96.7100,Oaxaca,Puerto Escondido,Ampliación
+68020,16.8850,-96.7000,Oaxaca,Puerto Escondido,Turística
+68030,16.8950,-96.6900,Oaxaca,Puerto Escondido,Playa
+68040,16.9050,-96.6800,Oaxaca,Puerto Escondido,Residencial
+69000,16.3016,-96.4884,Oaxaca,Huatulco,Centro
+69010,16.3050,-96.4700,Oaxaca,Huatulco,Ampliación
+69020,16.3150,-96.4600,Oaxaca,Huatulco,Turística
+69030,16.3250,-96.4500,Oaxaca,Huatulco,Playa
+69040,16.3350,-96.4400,Oaxaca,Huatulco,Residencial
+45000,19.0414,-96.7265,Veracruz,Xalapa,Centro
+45010,19.0500,-96.7100,Veracruz,Xalapa,Ampliación
+45020,19.0600,-96.7000,Veracruz,Xalapa,Barrio Viejo
+45030,19.0700,-96.6900,Veracruz,Xalapa,Residencial
+45040,19.0800,-96.6800,Veracruz,Xalapa,Tecnológico
+45050,19.0900,-96.6700,Veracruz,Xalapa,Industrial
+91000,19.1942,-96.1374,Veracruz,Veracruz,Centro
+91010,19.2050,-96.1200,Veracruz,Veracruz,Puerto
+91020,19.2150,-96.1100,Veracruz,Veracruz,Ampliación
+91030,19.2250,-96.1000,Veracruz,Veracruz,Boca del Río
+91040,19.2350,-96.0900,Veracruz,Veracruz,Residencial
+91050,19.2450,-96.0800,Veracruz,Veracruz,Turística
+94000,18.6345,-97.0099,Veracruz,Orizaba,Centro
+94010,18.6450,-96.9900,Veracruz,Orizaba,Ampliación
+94020,18.6550,-96.9800,Veracruz,Orizaba,Barrio Viejo
+94030,18.6650,-96.9700,Veracruz,Orizaba,Residencial
+94040,18.6750,-96.9600,Veracruz,Orizaba,Tecnológico
+72000,18.8732,-99.2381,Guerrero,Acapulco de Juárez,Centro
+72010,18.8800,-99.2200,Guerrero,Acapulco de Juárez,Barrio Viejo
+72020,18.8900,-99.2100,Guerrero,Acapulco de Juárez,Turística
+72030,18.9000,-99.2000,Guerrero,Acapulco de Juárez,Las Playas
+72040,18.9100,-99.1900,Guerrero,Acapulco de Juárez,Condominios
+72050,18.9200,-99.1800,Guerrero,Acapulco de Juárez,Residencial
+39000,17.0686,-101.2756,Guerrero,Chilpancingo de los Bravo,Centro
+39010,17.0750,-101.2600,Guerrero,Chilpancingo de los Bravo,Ampliación
+39020,17.0850,-101.2500,Guerrero,Chilpancingo de los Bravo,Barrio Viejo
+39030,17.0950,-101.2400,Guerrero,Chilpancingo de los Bravo,Residencial
+39040,17.1050,-101.2300,Guerrero,Chilpancingo de los Bravo,Tecnológico
+40000,17.5527,-101.5297,Guerrero,Taxco de Alarcón,Centro
+40010,17.5600,-101.5100,Guerrero,Taxco de Alarcón,Ampliación
+40020,17.5700,-101.5000,Guerrero,Taxco de Alarcón,Barrio Viejo
+40030,17.5800,-101.4900,Guerrero,Taxco de Alarcón,Residencial
+40040,17.5900,-101.4800,Guerrero,Taxco de Alarcón,Tecnológico
+50000,18.8862,-97.0928,Morelos,Cuernavaca,Centro
+50010,18.8950,-97.0800,Morelos,Cuernavaca,Ampliación Centro
+50020,18.9050,-97.0700,Morelos,Cuernavaca,Barrio Viejo
+50030,18.9150,-97.0600,Morelos,Cuernavaca,La Cruz
+50040,18.9250,-97.0500,Morelos,Cuernavaca,Lomas de Cortés
+50050,18.9350,-97.0400,Morelos,Cuernavaca,Chapultepec
+50060,18.9450,-97.0300,Morelos,Cuernavaca,Tabachines
+50070,18.9550,-97.0200,Morelos,Cuernavaca,Palmira
+62000,18.6345,-99.1789,Morelos,Jiutepec,Centro
+62010,18.6450,-99.1600,Morelos,Jiutepec,Ampliación
+62020,18.6550,-99.1500,Morelos,Jiutepec,Barrio Viejo
+62030,18.6650,-99.1400,Morelos,Jiutepec,Residencial
+62040,18.6750,-99.1300,Morelos,Jiutepec,Tecnológico
+74000,18.4161,-98.9247,Puebla,Puebla,Centro
+74010,18.4250,-98.9100,Puebla,Puebla,Barrio Viejo
+74020,18.4350,-98.9000,Puebla,Puebla,Ampliación
+74030,18.4450,-98.8900,Puebla,Puebla,Residencial
+74040,18.4550,-98.8800,Puebla,Puebla,Tecnológico
+74050,18.4650,-98.8700,Puebla,Puebla,Industrial
+75000,19.0468,-98.2024,Puebla,Tehuacán,Centro
+75010,19.0550,-98.1900,Puebla,Tehuacán,Ampliación
+75020,19.0650,-98.1800,Puebla,Tehuacán,Barrio Viejo
+75030,19.0750,-98.1700,Puebla,Tehuacán,Residencial
+75040,19.0850,-98.1600,Puebla,Tehuacán,Tecnológico
+73000,19.5327,-98.9234,Estado de México,Toluca,Centro
+73010,19.5450,-98.9100,Estado de México,Toluca,Ampliación Centro
+73020,19.5550,-98.9000,Estado de México,Toluca,Barrio Viejo
+73030,19.5650,-98.8900,Estado de México,Toluca,Residencial
+73040,19.5750,-98.8800,Estado de México,Toluca,Tecnológico
+73050,19.5850,-98.8700,Estado de México,Toluca,Industrial
+50000,19.3435,-99.5654,Estado de México,Ecatepec de Morelos,Centro
+50010,19.3550,-99.5500,Estado de México,Ecatepec de Morelos,Ampliación
+50020,19.3650,-99.5400,Estado de México,Ecatepec de Morelos,Barrio Viejo
+50030,19.3750,-99.5300,Estado de México,Ecatepec de Morelos,Residencial
+50040,19.3850,-99.5200,Estado de México,Ecatepec de Morelos,Tecnológico
+54000,19.2867,-99.0654,Estado de México,Ixtapaluca,Centro
+54010,19.2950,-99.0500,Estado de México,Ixtapaluca,Ampliación
+54020,19.3050,-99.0400,Estado de México,Ixtapaluca,Barrio Viejo
+54030,19.3150,-99.0300,Estado de México,Ixtapaluca,Residencial
+54040,19.3250,-99.0200,Estado de México,Ixtapaluca,Tecnológico
+52000,19.2867,-99.0654,Estado de México,Naucalpan de Juárez,Centro
+52010,19.2950,-99.0500,Estado de México,Naucalpan de Juárez,Ampliación
+52020,19.3050,-99.0400,Estado de México,Naucalpan de Juárez,Barrio Viejo
+52030,19.3150,-99.0300,Estado de México,Naucalpan de Juárez,Residencial
+52040,19.3250,-99.0200,Estado de México,Naucalpan de Juárez,Tecnológico
+58000,19.2867,-99.0654,Estado de México,Tlalnepantla de Baz,Centro
+58010,19.2950,-99.0500,Estado de México,Tlalnepantla de Baz,Ampliación
+58020,19.3050,-99.0400,Estado de México,Tlalnepantla de Baz,Barrio Viejo
+58030,19.3150,-99.0300,Estado de México,Tlalnepantla de Baz,Residencial
+58040,19.3250,-99.0200,Estado de México,Tlalnepantla de Baz,Tecnológico
+55000,19.1954,-99.2314,Estado de México,La Paz,Centro
+55010,19.2050,-99.2100,Estado de México,La Paz,Ampliación
+55020,19.2150,-99.2000,Estado de México,La Paz,Barrio Viejo
+55030,19.2250,-99.1900,Estado de México,La Paz,Residencial
+55040,19.2350,-99.1800,Estado de México,La Paz,Tecnológico
+57000,19.2867,-99.0654,Estado de México,Ixtapaluca,Centro
+57010,19.2950,-99.0500,Estado de México,Ixtapaluca,Ampliación
+57020,19.3050,-99.0400,Estado de México,Ixtapaluca,Barrio Viejo
+57030,19.3150,-99.0300,Estado de México,Ixtapaluca,Residencial
+57040,19.3250,-99.0200,Estado de México,Ixtapaluca,Tecnológico
+66000,20.1164,-87.3249,Quintana Roo,Tulum,Centro
+66010,20.1250,-87.3100,Quintana Roo,Tulum,Ampliación
+66020,20.1350,-87.3000,Quintana Roo,Tulum,Barrio Viejo
+66030,20.1450,-87.2900,Quintana Roo,Tulum,Residencial
+66040,20.1550,-87.2800,Quintana Roo,Tulum,Tecnológico
+44000,21.1529,-101.6854,Guanajuato,Guanajuato,Centro
+44010,21.1650,-101.6700,Guanajuato,Guanajuato,Ampliación Centro
+44020,21.1750,-101.6600,Guanajuato,Guanajuato,Barrio Viejo
+44030,21.1850,-101.6500,Guanajuato,Guanajuato,Residencial
+44040,21.1950,-101.6400,Guanajuato,Guanajuato,Tecnológico
+37000,20.5890,-101.2552,Guanajuato,León,Centro
+37010,20.6050,-101.2400,Guanajuato,León,Ampliación Centro
+37020,20.6150,-101.2300,Guanajuato,León,Barrio Viejo
+37030,20.6250,-101.2200,Guanajuato,León,Residencial
+37040,20.6350,-101.2100,Guanajuato,León,Tecnológico
+36000,20.8864,-101.5469,Guanajuato,San Miguel de Allende,Centro
+36010,20.9050,-101.5300,Guanajuato,San Miguel de Allende,Ampliación
+36020,20.9150,-101.5200,Guanajuato,San Miguel de Allende,Barrio Viejo
+36030,20.9250,-101.5100,Guanajuato,San Miguel de Allende,Residencial
+36040,20.9350,-101.5000,Guanajuato,San Miguel de Allende,Tecnológico
+34000,22.1505,-101.5542,Zacatecas,Zacatecas,Centro
+34010,22.1650,-101.5300,Zacatecas,Zacatecas,Ampliación Centro
+34020,22.1750,-101.5200,Zacatecas,Zacatecas,Barrio Viejo
+34030,22.1850,-101.5100,Zacatecas,Zacatecas,Residencial
+34040,22.1950,-101.5000,Zacatecas,Zacatecas,Tecnológico
+98000,22.2709,-102.5880,Zacatecas,Fresnillo,Centro
+98010,22.2850,-102.5700,Zacatecas,Fresnillo,Ampliación
+98020,22.2950,-102.5600,Zacatecas,Fresnillo,Barrio Viejo
+98030,22.3050,-102.5500,Zacatecas,Fresnillo,Residencial
+98040,22.3150,-102.5400,Zacatecas,Fresnillo,Tecnológico
+99000,22.4671,-102.2927,Zacatecas,Sombrerete,Centro
+99010,22.4850,-102.2700,Zacatecas,Sombrerete,Ampliación
+99020,22.4950,-102.2600,Zacatecas,Sombrerete,Barrio Viejo
+99030,22.5050,-102.2500,Zacatecas,Sombrerete,Residencial
+99040,22.5150,-102.2400,Zacatecas,Sombrerete,Tecnológico
+25000,24.0277,-104.6532,Durango,Gómez Palacio,Centro
+25010,24.0450,-104.6300,Durango,Gómez Palacio,Ampliación
+25020,24.0550,-104.6200,Durango,Gómez Palacio,Barrio Viejo
+25030,24.0650,-104.6100,Durango,Gómez Palacio,Residencial
+25040,24.0750,-104.6000,Durango,Gómez Palacio,Tecnológico
+34000,23.2345,-106.4167,Sinaloa,Culiacán,Centro
+34010,23.2550,-106.3900,Sinaloa,Culiacán,Ampliación Centro
+34020,23.2650,-106.3800,Sinaloa,Culiacán,Barrio Viejo
+34030,23.2750,-106.3700,Sinaloa,Culiacán,Residencial
+34040,23.2850,-106.3600,Sinaloa,Culiacán,Tecnológico
+82000,25.5917,-109.9789,Sinaloa,Mazatlán,Centro
+82010,25.6050,-109.9600,Sinaloa,Mazatlán,Ampliación Centro
+82020,25.6150,-109.9500,Sinaloa,Mazatlán,Barrio Viejo
+82030,25.6250,-109.9400,Sinaloa,Mazatlán,Playa
+82040,25.6350,-109.9300,Sinaloa,Mazatlán,Residencial
+70000,21.5007,-104.8734,Nayarit,Tepic,Centro
+70010,21.5150,-104.8500,Nayarit,Tepic,Ampliación Centro
+70020,21.5250,-104.8400,Nayarit,Tepic,Barrio Viejo
+70030,21.5350,-104.8300,Nayarit,Tepic,Residencial
+70040,21.5450,-104.8200,Nayarit,Tepic,Tecnológico
+63000,21.2346,-105.2345,Nayarit,Sayulita,Centro
+63010,21.2450,-105.2200,Nayarit,Sayulita,Ampliación
+63020,21.2550,-105.2100,Nayarit,Sayulita,Barrio Viejo
+63030,21.2650,-105.2000,Nayarit,Sayulita,Residencial
+63040,21.2750,-105.1900,Nayarit,Sayulita,Tecnológico
+28000,20.0000,-102.5000,Jalisco,Zapopan,Centro
+28010,20.0150,-102.4800,Jalisco,Zapopan,Ampliación Centro
+28020,20.0250,-102.4700,Jalisco,Zapopan,Barrio Viejo
+28030,20.0350,-102.4600,Jalisco,Zapopan,Residencial
+28040,20.0450,-102.4500,Jalisco,Zapopan,Tecnológico
+45000,20.6345,-103.3504,Jalisco,Puerto Vallarta,Centro
+45010,20.6550,-103.3200,Jalisco,Puerto Vallarta,Ampliación Centro
+45020,20.6650,-103.3100,Jalisco,Puerto Vallarta,Barrio Viejo
+45030,20.6750,-103.3000,Jalisco,Puerto Vallarta,Playa
+45040,20.6850,-103.2900,Jalisco,Puerto Vallarta,Residencial
+31000,19.4500,-104.5432,Colima,Colima,Centro
+31010,19.4650,-104.5200,Colima,Colima,Ampliación Centro
+31020,19.4750,-104.5100,Colima,Colima,Barrio Viejo
+31030,19.4850,-104.5000,Colima,Colima,Residencial
+31040,19.4950,-104.4900,Colima,Colima,Tecnológico
+28000,19.2500,-104.6234,Colima,Manzanillo,Centro
+28010,19.2650,-104.5900,Colima,Manzanillo,Ampliación Centro
+28020,19.2750,-104.5800,Colima,Manzanillo,Barrio Viejo
+28030,19.2850,-104.5700,Colima,Manzanillo,Residencial
+28040,19.2950,-104.5600,Colima,Manzanillo,Tecnológico
+48000,18.4345,-92.3456,Tabasco,Villahermosa,Centro
+48010,18.4550,-92.3200,Tabasco,Villahermosa,Ampliación Centro
+48020,18.4650,-92.3100,Tabasco,Villahermosa,Barrio Viejo
+48030,18.4750,-92.3000,Tabasco,Villahermosa,Residencial
+48040,18.4850,-92.2900,Tabasco,Villahermosa,Tecnológico
+86000,18.6234,-92.4567,Tabasco,Cárdenas,Centro
+86010,18.6450,-92.4300,Tabasco,Cárdenas,Ampliación
+86020,18.6550,-92.4200,Tabasco,Cárdenas,Barrio Viejo
+86030,18.6650,-92.4100,Tabasco,Cárdenas,Residencial
+86040,18.6750,-92.4000,Tabasco,Cárdenas,Tecnológico
+86000,17.3898,-92.1345,Campeche,San Francisco de Campeche,Centro
+86010,17.4050,-92.1200,Campeche,San Francisco de Campeche,Ampliación
+86020,17.4150,-92.1100,Campeche,San Francisco de Campeche,Barrio Viejo
+86030,17.4250,-92.1000,Campeche,San Francisco de Campeche,Residencial
+86040,17.4350,-92.0900,Campeche,San Francisco de Campeche,Tecnológico
+97000,20.8648,-87.0738,Yucatán,Mérida,Centro
+97000,20.8800,-87.0600,Yucatán,Mérida,Centro
+97010,20.8900,-87.0500,Yucatán,Mérida,Ampliación Centro
+97020,20.9000,-87.0400,Yucatán,Mérida,Barrio Viejo
+97030,20.9100,-87.0300,Yucatán,Mérida,Residencial
+97040,20.9200,-87.0200,Yucatán,Mérida,Tecnológico
+24000,21.1650,-87.8345,Yucatán,Cancún,Centro
+24010,21.1850,-87.8100,Yucatán,Cancún,Ampliación
+24020,21.1950,-87.8000,Yucatán,Cancún,Barrio Viejo
+24030,21.2050,-87.7900,Yucatán,Cancún,Residencial
+24040,21.2150,-87.7800,Yucatán,Cancún,Tecnológico
+88000,18.8734,-98.1234,Tlaxcala,Tlaxcala,Centro
+88010,18.8900,-98.1100,Tlaxcala,Tlaxcala,Ampliación
+88020,18.9000,-98.1000,Tlaxcala,Tlaxcala,Barrio Viejo
+88030,18.9100,-97.9900,Tlaxcala,Tlaxcala,Residencial
+88040,18.9200,-97.9800,Tlaxcala,Tlaxcala,Tecnológico
+90000,19.3262,-98.2345,Tlaxcala,Apizaco,Centro
+90010,19.3450,-98.2100,Tlaxcala,Apizaco,Ampliación
+90020,19.3550,-98.2000,Tlaxcala,Apizaco,Barrio Viejo
+90030,19.3650,-98.1900,Tlaxcala,Apizaco,Residencial
+90040,19.3750,-98.1800,Tlaxcala,Apizaco,Tecnológico
+64000,20.1234,-99.6789,Querétaro,Querétaro,Centro
+64010,20.1450,-99.6500,Querétaro,Querétaro,Ampliación Centro
+64020,20.1550,-99.6400,Querétaro,Querétaro,Barrio Viejo
+64030,20.1650,-99.6300,Querétaro,Querétaro,Residencial
+64040,20.1750,-99.6200,Querétaro,Querétaro,Tecnológico
+76000,20.3456,-99.8765,Querétaro,San Juan del Río,Centro
+76010,20.3650,-99.8500,Querétaro,San Juan del Río,Ampliación
+76020,20.3750,-99.8400,Querétaro,San Juan del Río,Barrio Viejo
+76030,20.3850,-99.8300,Querétaro,San Juan del Río,Residencial
+76040,20.3950,-99.8200,Querétaro,San Juan del Río,Tecnológico
+42000,21.1505,-99.6789,Hidalgo,Pachuca de Soto,Centro
+42010,21.1650,-99.6500,Hidalgo,Pachuca de Soto,Ampliación Centro
+42020,21.1750,-99.6400,Hidalgo,Pachuca de Soto,Barrio Viejo
+42030,21.1850,-99.6300,Hidalgo,Pachuca de Soto,Residencial
+42040,21.1950,-99.6200,Hidalgo,Pachuca de Soto,Tecnológico
+42000,20.0864,-98.2765,Hidalgo,Tulancingo de Bravo,Centro
+42010,20.1050,-98.2500,Hidalgo,Tulancingo de Bravo,Ampliación
+42020,20.1150,-98.2400,Hidalgo,Tulancingo de Bravo,Barrio Viejo
+42030,20.1250,-98.2300,Hidalgo,Tulancingo de Bravo,Residencial
+42040,20.1350,-98.2200,Hidalgo,Tulancingo de Bravo,Tecnológico
+86000,18.5234,-102.3456,Baja California Sur,La Paz,Centro
+86010,18.5450,-102.3200,Baja California Sur,La Paz,Ampliación Centro
+86020,18.5550,-102.3100,Baja California Sur,La Paz,Barrio Viejo
+86030,18.5650,-102.3000,Baja California Sur,La Paz,Residencial
+86040,18.5750,-102.2900,Baja California Sur,La Paz,Tecnológico
+23000,24.1456,-110.3456,Baja California Sur,Los Cabos,Centro
+23010,24.1650,-110.3200,Baja California Sur,Los Cabos,Ampliación
+23020,24.1750,-110.3100,Baja California Sur,Los Cabos,Barrio Viejo
+23030,24.1850,-110.3000,Baja California Sur,Los Cabos,Residencial
+23040,24.1950,-110.2900,Baja California Sur,Los Cabos,Tecnológico
+23000,24.1456,-110.3456,Baja California Sur,San José del Cabo,Centro
+23010,24.1650,-110.3200,Baja California Sur,San José del Cabo,Ampliación
+23020,24.1750,-110.3100,Baja California Sur,San José del Cabo,Barrio Viejo
+23030,24.1850,-110.3000,Baja California Sur,San José del Cabo,Residencial
+23040,24.1950,-110.2900,Baja California Sur,San José del Cabo,Tecnológico
