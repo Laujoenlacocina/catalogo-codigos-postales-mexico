@@ -1,0 +1,427 @@
+Código Postal,Latitud,Longitud,Estado,Municipio,Colonia
+01000,19.4326,-99.1332,CDMX,Cuauhtémoc,Centro
+01010,19.4348,-99.1355,CDMX,Cuauhtémoc,Centro
+01020,19.4309,-99.1309,CDMX,Cuauhtémoc,Centro
+01030,19.4291,-99.1253,CDMX,Cuauhtémoc,Centro
+01040,19.4370,-99.1434,CDMX,Cuauhtémoc,Centro
+01050,19.4353,-99.1477,CDMX,Cuauhtémoc,Centro
+01060,19.4309,-99.1586,CDMX,Cuauhtémoc,Centro
+01070,19.4270,-99.1518,CDMX,Cuauhtémoc,Centro
+01080,19.4248,-99.1413,CDMX,Cuauhtémoc,Centro
+01090,19.4200,-99.1366,CDMX,Cuauhtémoc,Centro
+01100,19.4159,-99.1295,CDMX,Cuauhtémoc,Centro
+01110,19.4136,-99.1373,CDMX,Cuauhtémoc,Centro
+01120,19.4182,-99.1457,CDMX,Cuauhtémoc,Centro
+01130,19.4204,-99.1537,CDMX,Cuauhtémoc,Centro
+01140,19.4249,-99.1595,CDMX,Cuauhtémoc,Centro
+01150,19.4291,-99.1647,CDMX,Cuauhtémoc,Centro
+01160,19.4332,-99.1679,CDMX,Cuauhtémoc,Centro
+01170,19.4374,-99.1610,CDMX,Cuauhtémoc,Centro
+01180,19.4416,-99.1531,CDMX,Cuauhtémoc,Centro
+01190,19.4459,-99.1453,CDMX,Cuauhtémoc,Centro
+01200,19.4501,-99.1375,CDMX,Cuauhtémoc,Centro
+01210,19.4543,-99.1297,CDMX,Cuauhtémoc,Centro
+01220,19.4585,-99.1219,CDMX,Cuauhtémoc,Centro
+01230,19.4627,-99.1141,CDMX,Cuauhtémoc,Centro
+01240,19.4669,-99.1063,CDMX,Cuauhtémoc,Centro
+01250,19.4300,-99.1200,CDMX,Cuauhtémoc,Centro
+01260,19.4350,-99.1250,CDMX,Cuauhtémoc,Centro
+01270,19.4400,-99.1300,CDMX,Cuauhtémoc,Centro
+01280,19.4450,-99.1350,CDMX,Cuauhtémoc,Centro
+01290,19.4500,-99.1400,CDMX,Cuauhtémoc,Centro
+02000,19.4297,-99.1443,CDMX,Azcapotzalco,San Francisco
+02010,19.4265,-99.1521,CDMX,Azcapotzalco,San Francisco
+02020,19.4233,-99.1599,CDMX,Azcapotzalco,San Francisco
+02030,19.4201,-99.1677,CDMX,Azcapotzalco,San Francisco
+02040,19.4169,-99.1755,CDMX,Azcapotzalco,San Francisco
+02050,19.4137,-99.1833,CDMX,Azcapotzalco,San Francisco
+02060,19.4105,-99.1911,CDMX,Azcapotzalco,San Francisco
+02070,19.4073,-99.1989,CDMX,Azcapotzalco,San Francisco
+02080,19.4041,-99.2067,CDMX,Azcapotzalco,San Francisco
+02090,19.4009,-99.2145,CDMX,Azcapotzalco,San Francisco
+02100,19.3977,-99.2223,CDMX,Azcapotzalco,San Francisco
+02110,19.3945,-99.2301,CDMX,Azcapotzalco,San Francisco
+02120,19.3913,-99.2379,CDMX,Azcapotzalco,San Francisco
+02130,19.3881,-99.2457,CDMX,Azcapotzalco,San Francisco
+02140,19.3849,-99.2535,CDMX,Azcapotzalco,San Francisco
+02150,19.3817,-99.2613,CDMX,Azcapotzalco,San Francisco
+02160,19.3785,-99.2691,CDMX,Azcapotzalco,San Francisco
+02170,19.3753,-99.2769,CDMX,Azcapotzalco,San Francisco
+02180,19.3721,-99.2847,CDMX,Azcapotzalco,San Francisco
+02190,19.3689,-99.2925,CDMX,Azcapotzalco,San Francisco
+02200,19.3657,-99.3003,CDMX,Azcapotzalco,San Francisco
+03000,19.4526,-99.0844,CDMX,Venustiano Carranza,Peñalosa
+03010,19.4494,-99.0766,CDMX,Venustiano Carranza,Peñalosa
+03020,19.4462,-99.0688,CDMX,Venustiano Carranza,Peñalosa
+03030,19.4430,-99.0610,CDMX,Venustiano Carranza,Peñalosa
+03040,19.4398,-99.0532,CDMX,Venustiano Carranza,Peñalosa
+03050,19.4366,-99.0454,CDMX,Venustiano Carranza,Peñalosa
+03060,19.4334,-99.0376,CDMX,Venustiano Carranza,Peñalosa
+03070,19.4302,-99.0298,CDMX,Venustiano Carranza,Peñalosa
+03080,19.4270,-99.0220,CDMX,Venustiano Carranza,Peñalosa
+03090,19.4238,-99.0142,CDMX,Venustiano Carranza,Peñalosa
+03100,19.4206,-98.9958,CDMX,Venustiano Carranza,Peñalosa
+03110,19.4174,-98.9880,CDMX,Venustiano Carranza,Peñalosa
+03120,19.4142,-98.9802,CDMX,Venustiano Carranza,Peñalosa
+03130,19.4110,-98.9724,CDMX,Venustiano Carranza,Peñalosa
+03140,19.4078,-98.9646,CDMX,Venustiano Carranza,Peñalosa
+03150,19.4046,-98.9568,CDMX,Venustiano Carranza,Peñalosa
+03160,19.4014,-98.9490,CDMX,Venustiano Carranza,Peñalosa
+03170,19.3982,-98.9412,CDMX,Venustiano Carranza,Peñalosa
+03180,19.3950,-98.9334,CDMX,Venustiano Carranza,Peñalosa
+03190,19.3918,-98.9256,CDMX,Venustiano Carranza,Peñalosa
+03200,19.3886,-98.9178,CDMX,Venustiano Carranza,Peñalosa
+04000,19.3642,-99.1711,CDMX,Coyoacán,Coyoacán
+04010,19.3610,-99.1633,CDMX,Coyoacán,Coyoacán
+04020,19.3578,-99.1555,CDMX,Coyoacán,Coyoacán
+04030,19.3546,-99.1477,CDMX,Coyoacán,Coyoacán
+04040,19.3514,-99.1399,CDMX,Coyoacán,Coyoacán
+04050,19.3482,-99.1321,CDMX,Coyoacán,Coyoacán
+04060,19.3450,-99.1243,CDMX,Coyoacán,Coyoacán
+04070,19.3418,-99.1165,CDMX,Coyoacán,Coyoacán
+04080,19.3386,-99.1087,CDMX,Coyoacán,Coyoacán
+04090,19.3354,-99.1009,CDMX,Coyoacán,Coyoacán
+04100,19.3322,-98.9931,CDMX,Coyoacán,Coyoacán
+04110,19.3290,-98.9853,CDMX,Coyoacán,Coyoacán
+04120,19.3258,-98.9775,CDMX,Coyoacán,Coyoacán
+04130,19.3226,-98.9697,CDMX,Coyoacán,Coyoacán
+04140,19.3194,-98.9619,CDMX,Coyoacán,Coyoacán
+04150,19.3162,-98.9541,CDMX,Coyoacán,Coyoacán
+04160,19.3130,-98.9463,CDMX,Coyoacán,Coyoacán
+04170,19.3098,-98.9385,CDMX,Coyoacán,Coyoacán
+04180,19.3066,-98.9307,CDMX,Coyoacán,Coyoacán
+04190,19.3034,-98.9229,CDMX,Coyoacán,Coyoacán
+04200,19.3002,-98.9151,CDMX,Coyoacán,Coyoacán
+04210,19.2970,-98.9073,CDMX,Coyoacán,Coyoacán
+04220,19.2938,-98.8995,CDMX,Coyoacán,Coyoacán
+04230,19.2906,-98.8917,CDMX,Coyoacán,Coyoacán
+04240,19.2874,-98.8839,CDMX,Coyoacán,Coyoacán
+04250,19.2842,-98.8761,CDMX,Coyoacán,Coyoacán
+04260,19.2810,-98.8683,CDMX,Coyoacán,Coyoacán
+04270,19.2778,-98.8605,CDMX,Coyoacán,Coyoacán
+04280,19.2746,-98.8527,CDMX,Coyoacán,Coyoacán
+04290,19.2714,-98.8449,CDMX,Coyoacán,Coyoacán
+04300,19.2682,-98.8371,CDMX,Coyoacán,Coyoacán
+05000,19.3837,-99.1870,CDMX,Benito Juárez,Del Valle
+05010,19.3805,-99.1792,CDMX,Benito Juárez,Del Valle
+05020,19.3773,-99.1714,CDMX,Benito Juárez,Del Valle
+05030,19.3741,-99.1636,CDMX,Benito Juárez,Del Valle
+05040,19.3709,-99.1558,CDMX,Benito Juárez,Del Valle
+05050,19.3677,-99.1480,CDMX,Benito Juárez,Del Valle
+05060,19.3645,-99.1402,CDMX,Benito Juárez,Del Valle
+05070,19.3613,-99.1324,CDMX,Benito Juárez,Del Valle
+05080,19.3581,-99.1246,CDMX,Benito Juárez,Del Valle
+05090,19.3549,-99.1168,CDMX,Benito Juárez,Del Valle
+05100,19.3517,-99.1090,CDMX,Benito Juárez,Del Valle
+05110,19.3485,-99.1012,CDMX,Benito Juárez,Del Valle
+05120,19.3453,-98.9934,CDMX,Benito Juárez,Del Valle
+05130,19.3421,-98.9856,CDMX,Benito Juárez,Del Valle
+05140,19.3389,-98.9778,CDMX,Benito Juárez,Del Valle
+05150,19.3357,-98.9700,CDMX,Benito Juárez,Del Valle
+05160,19.3325,-98.9622,CDMX,Benito Juárez,Del Valle
+05170,19.3293,-98.9544,CDMX,Benito Juárez,Del Valle
+05180,19.3261,-98.9466,CDMX,Benito Juárez,Del Valle
+05190,19.3229,-98.9388,CDMX,Benito Juárez,Del Valle
+05200,19.3197,-98.9310,CDMX,Benito Juárez,Del Valle
+05210,19.3165,-98.9232,CDMX,Benito Juárez,Del Valle
+05220,19.3133,-98.9154,CDMX,Benito Juárez,Del Valle
+05230,19.3101,-98.9076,CDMX,Benito Juárez,Del Valle
+05240,19.3069,-98.8998,CDMX,Benito Juárez,Del Valle
+05250,19.3037,-98.8920,CDMX,Benito Juárez,Del Valle
+05260,19.3005,-98.8842,CDMX,Benito Juárez,Del Valle
+05270,19.2973,-98.8764,CDMX,Benito Juárez,Del Valle
+05280,19.2941,-98.8686,CDMX,Benito Juárez,Del Valle
+05290,19.2909,-98.8608,CDMX,Benito Juárez,Del Valle
+05300,19.2877,-98.8530,CDMX,Benito Juárez,Del Valle
+06000,19.4038,-99.2159,CDMX,Cuauhtémoc,Roma
+06010,19.4006,-99.2081,CDMX,Cuauhtémoc,Roma
+06020,19.3974,-99.2003,CDMX,Cuauhtémoc,Roma
+06030,19.3942,-99.1925,CDMX,Cuauhtémoc,Roma
+06040,19.3910,-99.1847,CDMX,Cuauhtémoc,Roma
+06050,19.3878,-99.1769,CDMX,Cuauhtémoc,Roma
+06060,19.3846,-99.1691,CDMX,Cuauhtémoc,Roma
+06070,19.3814,-99.1613,CDMX,Cuauhtémoc,Roma
+06080,19.3782,-99.1535,CDMX,Cuauhtémoc,Roma
+06090,19.3750,-99.1457,CDMX,Cuauhtémoc,Roma
+06100,19.3718,-99.1379,CDMX,Cuauhtémoc,Roma
+06110,19.3686,-99.1301,CDMX,Cuauhtémoc,Roma
+06120,19.3654,-99.1223,CDMX,Cuauhtémoc,Roma
+06130,19.3622,-99.1145,CDMX,Cuauhtémoc,Roma
+06140,19.3590,-99.1067,CDMX,Cuauhtémoc,Roma
+06150,19.3558,-98.9989,CDMX,Cuauhtémoc,Roma
+06160,19.3526,-98.9911,CDMX,Cuauhtémoc,Roma
+06170,19.3494,-98.9833,CDMX,Cuauhtémoc,Roma
+06180,19.3462,-98.9755,CDMX,Cuauhtémoc,Roma
+06190,19.3430,-98.9677,CDMX,Cuauhtémoc,Roma
+06200,19.3398,-98.9599,CDMX,Cuauhtémoc,Roma
+06210,19.3366,-98.9521,CDMX,Cuauhtémoc,Roma
+06220,19.3334,-98.9443,CDMX,Cuauhtémoc,Roma
+06230,19.3302,-98.9365,CDMX,Cuauhtémoc,Roma
+06240,19.3270,-98.9287,CDMX,Cuauhtémoc,Roma
+06250,19.3238,-98.9209,CDMX,Cuauhtémoc,Roma
+06260,19.3206,-98.9131,CDMX,Cuauhtémoc,Roma
+06270,19.3174,-98.9053,CDMX,Cuauhtémoc,Roma
+06280,19.3142,-98.8975,CDMX,Cuauhtémoc,Roma
+06290,19.3110,-98.8897,CDMX,Cuauhtémoc,Roma
+06300,19.3078,-98.8819,CDMX,Cuauhtémoc,Roma
+07000,19.4744,-99.0984,CDMX,Gustavo A. Madero,Vallejo
+07010,19.4712,-99.0906,CDMX,Gustavo A. Madero,Vallejo
+07020,19.4680,-99.0828,CDMX,Gustavo A. Madero,Vallejo
+07030,19.4648,-99.0750,CDMX,Gustavo A. Madero,Vallejo
+07040,19.4616,-99.0672,CDMX,Gustavo A. Madero,Vallejo
+07050,19.4584,-99.0594,CDMX,Gustavo A. Madero,Vallejo
+07060,19.4552,-99.0516,CDMX,Gustavo A. Madero,Vallejo
+07070,19.4520,-99.0438,CDMX,Gustavo A. Madero,Vallejo
+07080,19.4488,-99.0360,CDMX,Gustavo A. Madero,Vallejo
+07090,19.4456,-99.0282,CDMX,Gustavo A. Madero,Vallejo
+07100,19.4424,-99.0204,CDMX,Gustavo A. Madero,Vallejo
+07110,19.4392,-99.0126,CDMX,Gustavo A. Madero,Vallejo
+07120,19.4360,-98.9922,CDMX,Gustavo A. Madero,Vallejo
+07130,19.4328,-98.9844,CDMX,Gustavo A. Madero,Vallejo
+07140,19.4296,-98.9766,CDMX,Gustavo A. Madero,Vallejo
+07150,19.4264,-98.9688,CDMX,Gustavo A. Madero,Vallejo
+07160,19.4232,-98.9610,CDMX,Gustavo A. Madero,Vallejo
+07170,19.4200,-98.9532,CDMX,Gustavo A. Madero,Vallejo
+07180,19.4168,-98.9454,CDMX,Gustavo A. Madero,Vallejo
+07190,19.4136,-98.9376,CDMX,Gustavo A. Madero,Vallejo
+07200,19.4104,-98.9298,CDMX,Gustavo A. Madero,Vallejo
+07210,19.4072,-98.9220,CDMX,Gustavo A. Madero,Vallejo
+07220,19.4040,-98.9142,CDMX,Gustavo A. Madero,Vallejo
+07230,19.4008,-98.9064,CDMX,Gustavo A. Madero,Vallejo
+07240,19.3976,-98.8986,CDMX,Gustavo A. Madero,Vallejo
+07250,19.3944,-98.8908,CDMX,Gustavo A. Madero,Vallejo
+07260,19.3912,-98.8830,CDMX,Gustavo A. Madero,Vallejo
+07270,19.3880,-98.8752,CDMX,Gustavo A. Madero,Vallejo
+07280,19.3848,-98.8674,CDMX,Gustavo A. Madero,Vallejo
+07290,19.3816,-98.8596,CDMX,Gustavo A. Madero,Vallejo
+07300,19.3784,-98.8518,CDMX,Gustavo A. Madero,Vallejo
+08000,19.3435,-99.0693,CDMX,Iztapalapa,Iztapalapa
+08010,19.3403,-99.0615,CDMX,Iztapalapa,Iztapalapa
+08020,19.3371,-99.0537,CDMX,Iztapalapa,Iztapalapa
+08030,19.3339,-99.0459,CDMX,Iztapalapa,Iztapalapa
+08040,19.3307,-99.0381,CDMX,Iztapalapa,Iztapalapa
+08050,19.3275,-99.0303,CDMX,Iztapalapa,Iztapalapa
+08060,19.3243,-99.0225,CDMX,Iztapalapa,Iztapalapa
+08070,19.3211,-99.0147,CDMX,Iztapalapa,Iztapalapa
+08080,19.3179,-98.9943,CDMX,Iztapalapa,Iztapalapa
+08090,19.3147,-98.9865,CDMX,Iztapalapa,Iztapalapa
+08100,19.3115,-98.9787,CDMX,Iztapalapa,Iztapalapa
+08110,19.3083,-98.9709,CDMX,Iztapalapa,Iztapalapa
+08120,19.3051,-98.9631,CDMX,Iztapalapa,Iztapalapa
+08130,19.3019,-98.9553,CDMX,Iztapalapa,Iztapalapa
+08140,19.2987,-98.9475,CDMX,Iztapalapa,Iztapalapa
+08150,19.2955,-98.9397,CDMX,Iztapalapa,Iztapalapa
+08160,19.2923,-98.9319,CDMX,Iztapalapa,Iztapalapa
+08170,19.2891,-98.9241,CDMX,Iztapalapa,Iztapalapa
+08180,19.2859,-98.9163,CDMX,Iztapalapa,Iztapalapa
+08190,19.2827,-98.9085,CDMX,Iztapalapa,Iztapalapa
+08200,19.2795,-98.9007,CDMX,Iztapalapa,Iztapalapa
+08210,19.2763,-98.8929,CDMX,Iztapalapa,Iztapalapa
+08220,19.2731,-98.8851,CDMX,Iztapalapa,Iztapalapa
+08230,19.2699,-98.8773,CDMX,Iztapalapa,Iztapalapa
+08240,19.2667,-98.8695,CDMX,Iztapalapa,Iztapalapa
+08250,19.2635,-98.8617,CDMX,Iztapalapa,Iztapalapa
+08260,19.2603,-98.8539,CDMX,Iztapalapa,Iztapalapa
+08270,19.2571,-98.8461,CDMX,Iztapalapa,Iztapalapa
+08280,19.2539,-98.8383,CDMX,Iztapalapa,Iztapalapa
+08290,19.2507,-98.8305,CDMX,Iztapalapa,Iztapalapa
+08300,19.2475,-98.8227,CDMX,Iztapalapa,Iztapalapa
+09000,19.2940,-99.0880,CDMX,Iztacalco,Iztacalco
+09010,19.2908,-99.0802,CDMX,Iztacalco,Iztacalco
+09020,19.2876,-99.0724,CDMX,Iztacalco,Iztacalco
+09030,19.2844,-99.0646,CDMX,Iztacalco,Iztacalco
+09040,19.2812,-99.0568,CDMX,Iztacalco,Iztacalco
+09050,19.2780,-99.0490,CDMX,Iztacalco,Iztacalco
+09060,19.2748,-99.0412,CDMX,Iztacalco,Iztacalco
+09070,19.2716,-99.0334,CDMX,Iztacalco,Iztacalco
+09080,19.2684,-99.0256,CDMX,Iztacalco,Iztacalco
+09090,19.2652,-99.0178,CDMX,Iztacalco,Iztacalco
+09100,19.2620,-98.9974,CDMX,Iztacalco,Iztacalco
+09110,19.2588,-98.9896,CDMX,Iztacalco,Iztacalco
+09120,19.2556,-98.9818,CDMX,Iztacalco,Iztacalco
+09130,19.2524,-98.9740,CDMX,Iztacalco,Iztacalco
+09140,19.2492,-98.9662,CDMX,Iztacalco,Iztacalco
+09150,19.2460,-98.9584,CDMX,Iztacalco,Iztacalco
+09160,19.2428,-98.9506,CDMX,Iztacalco,Iztacalco
+09170,19.2396,-98.9428,CDMX,Iztacalco,Iztacalco
+09180,19.2364,-98.9350,CDMX,Iztacalco,Iztacalco
+09190,19.2332,-98.9272,CDMX,Iztacalco,Iztacalco
+09200,19.2300,-98.9194,CDMX,Iztacalco,Iztacalco
+10000,19.4853,-99.2581,CDMX,Miguel Hidalgo,Anzures
+10010,19.4821,-99.2503,CDMX,Miguel Hidalgo,Anzures
+10020,19.4789,-99.2425,CDMX,Miguel Hidalgo,Anzures
+10030,19.4757,-99.2347,CDMX,Miguel Hidalgo,Anzures
+10040,19.4725,-99.2269,CDMX,Miguel Hidalgo,Anzures
+10050,19.4693,-99.2191,CDMX,Miguel Hidalgo,Anzures
+10060,19.4661,-99.2113,CDMX,Miguel Hidalgo,Anzures
+10070,19.4629,-99.2035,CDMX,Miguel Hidalgo,Anzures
+10080,19.4597,-99.1957,CDMX,Miguel Hidalgo,Anzures
+10090,19.4565,-99.1879,CDMX,Miguel Hidalgo,Anzures
+10100,19.4533,-99.1801,CDMX,Miguel Hidalgo,Anzures
+10110,19.4501,-99.1723,CDMX,Miguel Hidalgo,Anzures
+10120,19.4469,-99.1645,CDMX,Miguel Hidalgo,Anzures
+10130,19.4437,-99.1567,CDMX,Miguel Hidalgo,Anzures
+10140,19.4405,-99.1489,CDMX,Miguel Hidalgo,Anzures
+10150,19.4373,-99.1411,CDMX,Miguel Hidalgo,Anzures
+10160,19.4341,-99.1333,CDMX,Miguel Hidalgo,Anzures
+10170,19.4309,-99.1255,CDMX,Miguel Hidalgo,Anzures
+10180,19.4277,-99.1177,CDMX,Miguel Hidalgo,Anzures
+10190,19.4245,-99.1099,CDMX,Miguel Hidalgo,Anzures
+10200,19.4213,-99.1021,CDMX,Miguel Hidalgo,Anzures
+10210,19.4181,-98.9943,CDMX,Miguel Hidalgo,Anzures
+10220,19.4149,-98.9865,CDMX,Miguel Hidalgo,Anzures
+10230,19.4117,-98.9787,CDMX,Miguel Hidalgo,Anzures
+10240,19.4085,-98.9709,CDMX,Miguel Hidalgo,Anzures
+10250,19.4053,-98.9631,CDMX,Miguel Hidalgo,Anzures
+10260,19.4021,-98.9553,CDMX,Miguel Hidalgo,Anzures
+10270,19.3989,-98.9475,CDMX,Miguel Hidalgo,Anzures
+10280,19.3957,-98.9397,CDMX,Miguel Hidalgo,Anzures
+10290,19.3925,-98.9319,CDMX,Miguel Hidalgo,Anzures
+10300,19.3893,-98.9241,CDMX,Miguel Hidalgo,Anzures
+11000,19.3300,-99.1864,CDMX,Álvaro Obregón,San Ángel
+11010,19.3268,-99.1786,CDMX,Álvaro Obregón,San Ángel
+11020,19.3236,-99.1708,CDMX,Álvaro Obregón,San Ángel
+11030,19.3204,-99.1630,CDMX,Álvaro Obregón,San Ángel
+11040,19.3172,-99.1552,CDMX,Álvaro Obregón,San Ángel
+11050,19.3140,-99.1474,CDMX,Álvaro Obregón,San Ángel
+11060,19.3108,-99.1396,CDMX,Álvaro Obregón,San Ángel
+11070,19.3076,-99.1318,CDMX,Álvaro Obregón,San Ángel
+11080,19.3044,-99.1240,CDMX,Álvaro Obregón,San Ángel
+11090,19.3012,-99.1162,CDMX,Álvaro Obregón,San Ángel
+11100,19.2980,-99.1084,CDMX,Álvaro Obregón,San Ángel
+11110,19.2948,-99.1006,CDMX,Álvaro Obregón,San Ángel
+11120,19.2916,-98.9928,CDMX,Álvaro Obregón,San Ángel
+11130,19.2884,-98.9850,CDMX,Álvaro Obregón,San Ángel
+11140,19.2852,-98.9772,CDMX,Álvaro Obregón,San Ángel
+11150,19.2820,-98.9694,CDMX,Álvaro Obregón,San Ángel
+11160,19.2788,-98.9616,CDMX,Álvaro Obregón,San Ángel
+11170,19.2756,-98.9538,CDMX,Álvaro Obregón,San Ángel
+11180,19.2724,-98.9460,CDMX,Álvaro Obregón,San Ángel
+11190,19.2692,-98.9382,CDMX,Álvaro Obregón,San Ángel
+11200,19.2660,-98.9304,CDMX,Álvaro Obregón,San Ángel
+12000,19.3049,-99.2714,CDMX,Magdalena Contreras,La Magdalena Contreras
+12010,19.3017,-99.2636,CDMX,Magdalena Contreras,La Magdalena Contreras
+12020,19.2985,-99.2558,CDMX,Magdalena Contreras,La Magdalena Contreras
+12030,19.2953,-99.2480,CDMX,Magdalena Contreras,La Magdalena Contreras
+12040,19.2921,-99.2402,CDMX,Magdalena Contreras,La Magdalena Contreras
+12050,19.2889,-99.2324,CDMX,Magdalena Contreras,La Magdalena Contreras
+12060,19.2857,-99.2246,CDMX,Magdalena Contreras,La Magdalena Contreras
+12070,19.2825,-99.2168,CDMX,Magdalena Contreras,La Magdalena Contreras
+12080,19.2793,-99.2090,CDMX,Magdalena Contreras,La Magdalena Contreras
+12090,19.2761,-99.2012,CDMX,Magdalena Contreras,La Magdalena Contreras
+12100,19.2729,-99.1934,CDMX,Magdalena Contreras,La Magdalena Contreras
+12110,19.2697,-99.1856,CDMX,Magdalena Contreras,La Magdalena Contreras
+12120,19.2665,-99.1778,CDMX,Magdalena Contreras,La Magdalena Contreras
+12130,19.2633,-99.1700,CDMX,Magdalena Contreras,La Magdalena Contreras
+12140,19.2601,-99.1622,CDMX,Magdalena Contreras,La Magdalena Contreras
+12150,19.2569,-99.1544,CDMX,Magdalena Contreras,La Magdalena Contreras
+12160,19.2537,-99.1466,CDMX,Magdalena Contreras,La Magdalena Contreras
+12170,19.2505,-99.1388,CDMX,Magdalena Contreras,La Magdalena Contreras
+12180,19.2473,-99.1310,CDMX,Magdalena Contreras,La Magdalena Contreras
+12190,19.2441,-99.1232,CDMX,Magdalena Contreras,La Magdalena Contreras
+12200,19.2409,-99.1154,CDMX,Magdalena Contreras,La Magdalena Contreras
+13000,19.3166,-99.0435,CDMX,Xochimilco,Xochimilco
+13010,19.3134,-99.0357,CDMX,Xochimilco,Xochimilco
+13020,19.3102,-99.0279,CDMX,Xochimilco,Xochimilco
+13030,19.3070,-99.0201,CDMX,Xochimilco,Xochimilco
+13040,19.3038,-99.0123,CDMX,Xochimilco,Xochimilco
+13050,19.3006,-98.9919,CDMX,Xochimilco,Xochimilco
+13060,19.2974,-98.9841,CDMX,Xochimilco,Xochimilco
+13070,19.2942,-98.9763,CDMX,Xochimilco,Xochimilco
+13080,19.2910,-98.9685,CDMX,Xochimilco,Xochimilco
+13090,19.2878,-98.9607,CDMX,Xochimilco,Xochimilco
+13100,19.2846,-98.9529,CDMX,Xochimilco,Xochimilco
+13110,19.2814,-98.9451,CDMX,Xochimilco,Xochimilco
+13120,19.2782,-98.9373,CDMX,Xochimilco,Xochimilco
+13130,19.2750,-98.9295,CDMX,Xochimilco,Xochimilco
+13140,19.2718,-98.9217,CDMX,Xochimilco,Xochimilco
+13150,19.2686,-98.9139,CDMX,Xochimilco,Xochimilco
+13160,19.2654,-98.9061,CDMX,Xochimilco,Xochimilco
+13170,19.2622,-98.8983,CDMX,Xochimilco,Xochimilco
+13180,19.2590,-98.8905,CDMX,Xochimilco,Xochimilco
+13190,19.2558,-98.8827,CDMX,Xochimilco,Xochimilco
+13200,19.2526,-98.8749,CDMX,Xochimilco,Xochimilco
+14000,19.2475,-99.0654,CDMX,Tláhuac,Tláhuac
+14010,19.2443,-99.0576,CDMX,Tláhuac,Tláhuac
+14020,19.2411,-99.0498,CDMX,Tláhuac,Tláhuac
+14030,19.2379,-99.0420,CDMX,Tláhuac,Tláhuac
+14040,19.2347,-99.0342,CDMX,Tláhuac,Tláhuac
+14050,19.2315,-99.0264,CDMX,Tláhuac,Tláhuac
+14060,19.2283,-99.0186,CDMX,Tláhuac,Tláhuac
+14070,19.2251,-99.0108,CDMX,Tláhuac,Tláhuac
+14080,19.2219,-98.9904,CDMX,Tláhuac,Tláhuac
+14090,19.2187,-98.9826,CDMX,Tláhuac,Tláhuac
+14100,19.2155,-98.9748,CDMX,Tláhuac,Tláhuac
+14110,19.2123,-98.9670,CDMX,Tláhuac,Tláhuac
+14120,19.2091,-98.9592,CDMX,Tláhuac,Tláhuac
+14130,19.2059,-98.9514,CDMX,Tláhuac,Tláhuac
+14140,19.2027,-98.9436,CDMX,Tláhuac,Tláhuac
+14150,19.1995,-98.9358,CDMX,Tláhuac,Tláhuac
+14160,19.1963,-98.9280,CDMX,Tláhuac,Tláhuac
+14170,19.1931,-98.9202,CDMX,Tláhuac,Tláhuac
+14180,19.1899,-98.9124,CDMX,Tláhuac,Tláhuac
+14190,19.1867,-98.9046,CDMX,Tláhuac,Tláhuac
+14200,19.1835,-98.8968,CDMX,Tláhuac,Tláhuac
+15000,19.4066,-99.0523,CDMX,Venustiano Carranza,Jardi
+15010,19.4034,-99.0445,CDMX,Venustiano Carranza,Jardi
+15020,19.4002,-99.0367,CDMX,Venustiano Carranza,Jardi
+15030,19.3970,-99.0289,CDMX,Venustiano Carranza,Jardi
+15040,19.3938,-99.0211,CDMX,Venustiano Carranza,Jardi
+15050,19.3906,-99.0133,CDMX,Venustiano Carranza,Jardi
+15060,19.3874,-98.9929,CDMX,Venustiano Carranza,Jardi
+15070,19.3842,-98.9851,CDMX,Venustiano Carranza,Jardi
+15080,19.3810,-98.9773,CDMX,Venustiano Carranza,Jardi
+15090,19.3778,-98.9695,CDMX,Venustiano Carranza,Jardi
+15100,19.3746,-98.9617,CDMX,Venustiano Carranza,Jardi
+15110,19.3714,-98.9539,CDMX,Venustiano Carranza,Jardi
+15120,19.3682,-98.9461,CDMX,Venustiano Carranza,Jardi
+15130,19.3650,-98.9383,CDMX,Venustiano Carranza,Jardi
+15140,19.3618,-98.9305,CDMX,Venustiano Carranza,Jardi
+15150,19.3586,-98.9227,CDMX,Venustiano Carranza,Jardi
+15160,19.3554,-98.9149,CDMX,Venustiano Carranza,Jardi
+15170,19.3522,-98.9071,CDMX,Venustiano Carranza,Jardi
+15180,19.3490,-98.8993,CDMX,Venustiano Carranza,Jardi
+15190,19.3458,-98.8915,CDMX,Venustiano Carranza,Jardi
+15200,19.3426,-98.8837,CDMX,Venustiano Carranza,Jardi
+16000,19.4574,-99.1707,CDMX,Cuauhtémoc,Cuauhtémoc
+16010,19.4542,-99.1629,CDMX,Cuauhtémoc,Cuauhtémoc
+16020,19.4510,-99.1551,CDMX,Cuauhtémoc,Cuauhtémoc
+16030,19.4478,-99.1473,CDMX,Cuauhtémoc,Cuauhtémoc
+16040,19.4446,-99.1395,CDMX,Cuauhtémoc,Cuauhtémoc
+16050,19.4414,-99.1317,CDMX,Cuauhtémoc,Cuauhtémoc
+16060,19.4382,-99.1239,CDMX,Cuauhtémoc,Cuauhtémoc
+16070,19.4350,-99.1161,CDMX,Cuauhtémoc,Cuauhtémoc
+16080,19.4318,-99.1083,CDMX,Cuauhtémoc,Cuauhtémoc
+16090,19.4286,-99.1005,CDMX,Cuauhtémoc,Cuauhtémoc
+16100,19.4254,-98.9927,CDMX,Cuauhtémoc,Cuauhtémoc
+16110,19.4222,-98.9849,CDMX,Cuauhtémoc,Cuauhtémoc
+16120,19.4190,-98.9771,CDMX,Cuauhtémoc,Cuauhtémoc
+16130,19.4158,-98.9693,CDMX,Cuauhtémoc,Cuauhtémoc
+16140,19.4126,-98.9615,CDMX,Cuauhtémoc,Cuauhtémoc
+16150,19.4094,-98.9537,CDMX,Cuauhtémoc,Cuauhtémoc
+16160,19.4062,-98.9459,CDMX,Cuauhtémoc,Cuauhtémoc
+16170,19.4030,-98.9381,CDMX,Cuauhtémoc,Cuauhtémoc
+16180,19.3998,-98.9303,CDMX,Cuauhtémoc,Cuauhtémoc
+16190,19.3966,-98.9225,CDMX,Cuauhtémoc,Cuauhtémoc
+16200,19.3934,-98.9147,CDMX,Cuauhtémoc,Cuauhtémoc
+28000,32.6150,-117.0382,Baja California,Tijuana,Zona Centro
+28010,32.5150,-117.0382,Baja California,Tijuana,Urbana
+28020,32.5250,-117.0482,Baja California,Tijuana,Ocampo
+28030,32.5350,-117.0582,Baja California,Tijuana,Cacho
+28040,32.5450,-117.0682,Baja California,Tijuana,La Presa
+28050,32.5550,-117.0782,Baja California,Tijuana,Mariano Matamoros
+28060,32.5650,-117.0882,Baja California,Tijuana,Alámeday
+28070,32.5750,-117.0982,Baja California,Tijuana,Mesa Hermosa
+28080,32.5850,-117.1082,Baja California,Tijuana,Madero
+28090,32.5950,-117.1182,Baja California,Tijuana,La Mesa
+28100,32.6050,-117.1282,Baja California,Tijuana,Libertad
+28110,32.6150,-117.1382,Baja California,Tijuana,Toribia
+28120,32.6250,-117.1482,Baja California,Tijuana,Camarena
+28130,32.6350,-117.1582,Baja California,Tijuana,Playas
+28140,32.6450,-117.1682,Baja California,Tijuana,La Jolla
+28150,32.6550,-117.1782,Baja California,Tijuana,Rosas Magallanes
+28160,32.6650,-117.1882,Baja California,Tijuana,Guaycura
+28170,32.6750,-117.1982,Baja California,Tijuana,Minería
+28180,32.6850,-117.2082,Baja California,Tijuana,Buenos Aires
+28190,32.6950,-117.2182,Baja California,Tijuana,Chapultepec
+28200,32.7050,-117.2282,Baja California,Tijuana,Sánchez Taboada
